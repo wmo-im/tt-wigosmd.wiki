@@ -4,9 +4,31 @@
 ## Agenda & Notes
 * **Welcome, adoption of [2022-09-07-TT-WIGOSMD-27](https://github.com/wmo-im/wmds/wiki/2022-09-07-TT-WIGOSMD-27) (5', jkl)**
 * **Secretariat updates (5', AM)**
-* **WMDR evolution** [WMDR 2.0](https://github.com/wmo-im/wmdr2) (20', jkl)
-* **WMDR KPIs**
+  * reminders
+    * next amendments for FT2023-1 need to be complete by mid-December
+    * next meeting is scheduled for 6 October, Joerg is unavailable
+  * GitHub changes
+    * https://github.com/wmo-im/tt-wigosmd
+    * new repositories 
+    * issue templates are improved
+    * FT2022-2 feedback: https://github.com/wmo-im/wmds/issues/415#issuecomment-1236866343
+
+* **WMDR KPIs?**
 * **Amendments to Codes**
+  * FT2023-1
+    1. https://github.com/wmo-im/wmds/issues/142? 
+    1. https://github.com/wmo-im/wmds/issues/336?
+    1. https://github.com/wmo-im/wmds/issues/389
+    1. https://github.com/wmo-im/wmds/issues/390
+    1. https://github.com/wmo-im/wmds/issues/391
+  * no milestone
+    1. https://github.com/wmo-im/wmds/issues/387
+    1. https://github.com/wmo-im/wmds/issues/414
+    1. https://github.com/wmo-im/wmds/issues/416
+    1. https://github.com/wmo-im/wmds/issues/417
+    1. https://github.com/wmo-im/wmds/issues/420
+    1. https://github.com/wmo-im/wmds/issues/418
+
 * AOB
 
 ## Actions
