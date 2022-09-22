@@ -15,6 +15,8 @@
 
 * **WMDR KPIs**
   * (Juan) looking for datasets to test and are currently using metadata from OSCAR and a WHOS OAI-endpoint; Metrics results grouping criteria (country, region, ...) -- are there other ways to group the results? 
+* **WMDR2 model**
+  * (Joerg) just had a cross collaboration meeting with Tom and TT-CDM chairs and there is some good progress on our common understanding. Will share the TECO presentation with this group when it's ready. 
 
 * **Amendments to Codes**
   * FT2023-1
