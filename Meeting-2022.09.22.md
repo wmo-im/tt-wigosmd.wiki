@@ -14,8 +14,8 @@
     * FT2022-2 feedback: https://github.com/wmo-im/wmds/issues/415#issuecomment-1236866343
 
 * **WMDR KPIs**
-  * Test datasets
-  * Metrics results grouping criteria (country, region, ...)
+  * (Juan) looking for datasets to test and are currently using metadata from OSCAR and a WHOS OAI-endpoint; Metrics results grouping criteria (country, region, ...) -- are there other ways to group the results? 
+
 * **Amendments to Codes**
   * FT2023-1
     1. https://github.com/wmo-im/wmds/issues/142? 
@@ -34,7 +34,7 @@
 * AOB
 
 ## Actions
- - [ ] action
+ - [ ] Juan send KPI image for TECO presentation
 
 ## Next meetings
 * date/time
