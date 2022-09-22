@@ -13,7 +13,9 @@
     * issue templates are improved
     * FT2022-2 feedback: https://github.com/wmo-im/wmds/issues/415#issuecomment-1236866343
 
-* **WMDR KPIs?**
+* **WMDR KPIs**
+  * Test datasets
+  * Metrics results grouping criteria (country, region, ...)
 * **Amendments to Codes**
   * FT2023-1
     1. https://github.com/wmo-im/wmds/issues/142? 
