@@ -37,6 +37,7 @@
 
 ## Actions
  - [ ] Juan send KPI image for TECO presentation
+ - [ ] Anna email Anthonin and Magali to follow up on https://github.com/wmo-im/wmds/issues/142
 
 ## Next meetings
 * date/time
