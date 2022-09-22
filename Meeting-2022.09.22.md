@@ -4,7 +4,7 @@
 ## Agenda & Notes
 * **Welcome, adoption of [2022-09-07-TT-WIGOSMD-27](https://github.com/wmo-im/wmds/wiki/2022-09-07-TT-WIGOSMD-27) (5', jkl)**
 * **Secretariat updates (5', AM)**
-* **WMDR evolution** (jkl)
+* **WMDR evolution** [WMDR 2.0](https://github.com/wmo-im/wmdr2) (20', jkl)
 * **WMDR KPIs**
 * **Amendments to Codes**
 * AOB
