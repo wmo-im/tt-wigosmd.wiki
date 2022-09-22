@@ -6,7 +6,7 @@
 * **Secretariat updates (5', AM)**
   * reminders
     * next amendments for FT2023-1 need to be complete by mid-December
-    * next meeting is scheduled for 6 October, Joerg is unavailable
+    * next meeting is scheduled for 6 October, Joerg is unavailable and Gao will chair
   * GitHub changes
     * https://github.com/wmo-im/tt-wigosmd
     * new repositories 
@@ -44,35 +44,35 @@
 **Team Members**    
 | Name | Present |  
 |-----------------------------------------------|---------|  
-| Jörg Klausen (Switzerland Chair TT-WIGOSMD) ||  
+| Jörg Klausen (Switzerland Chair TT-WIGOSMD) |X|  
 | Tom Kralidis (Canada ET-Metadata Chair) ||  
-| Gao Chen (USA) ||  
+| Gao Chen (USA) |X|  
 | Lara Ferrighi (Norway) | |  
-| Rainer Maerz (Germany) ||  
+| Rainer Maerz (Germany) |X|  
 | Shuli HAN (China) ||  
-| Juan Bianchi (Argentina) | |
+| Juan Bianchi (Argentina) |X|
 | Yuanhe LI (stand in for Shuli) ||
 
 **WMO Secretariat**    
 | Name                | Present |
 |---------------------|---------|
 | Enrico Fucile       | |
-| Anna Milan          ||
+| Anna Milan          |X|
 | Xiaoxia Chen        | |
-| David Berry         ||
-| Rodica Nitu         | |
+| David Berry         |X|
+| Rodica Nitu         |X|
 | Lize Anthonin (OceanOPS) | |  
-| Johanna Korhonen    | |   
+| Johanna Korhonen    |X|   
 | Magali Krieger (OceanOPS)| |
-| Washington Otieno  | |   
+| Washington Otieno  |X|   
 
 **Collaborators**  
 | Name                | Present |
 |---------------------|---------|
 | Franziska Stürzl ||  
 | Jitze van der Meulen (KNMI) ||  
-| John Eyre (retired from UK MetOffice) ||
+| John Eyre (retired from UK MetOffice) |X|
 | Tanja Kleinart, ET-WT| |
 | Samantha Linnerts, ET-WT| |
-| Thinesh Sornalingam, ET-WT| |
+| Thinesh Sornalingam, ET-WT|X|
 | Markus Fiebig, NILU| |
