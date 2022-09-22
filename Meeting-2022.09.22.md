@@ -40,7 +40,7 @@
  - [ ] Anna email Anthonin and Magali to follow up on https://github.com/wmo-im/wmds/issues/142
 
 ## Next meetings
-* date/time
+* 6 October 2022 (chaired by Gao)
 
 ## Attendees
 
