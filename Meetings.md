@@ -1,5 +1,6 @@
 # 2022
-* [Meeting 2022.09.22](https://github.com/wmo-im/tt-wigosmd/wiki/Meeting-2022.09.22)
+* [2022.10.06-TT-WIGOSMD](https://github.com/wmo-im/tt-wigosmd/wiki/2022.10.06-TT-WIGOSMD)
+* [2022.09.22-TT-WIGOSMD](https://github.com/wmo-im/tt-wigosmd/wiki/2022.09.22-TT-WIGOSMD)
 * [Collaboration meeting 22.09.2022](https://github.com/wmo-im/tt-wigosmd/wiki/2022.09.22-Collaboration-meeting)
 
 # Previous meetings
