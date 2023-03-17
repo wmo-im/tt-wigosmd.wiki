@@ -5,6 +5,7 @@
 * Welcome, adoption of [2023-03-02-TT-WIGOSMD](https://github.com/wmo-im/tt-wigosmd/wiki/2023.03.02-TT-WIGOSMD) (5')
 * Secretariat updates (Anna) 
   * [FT2023-1 Proposal is now out for review by NFPs](https://github.com/wmo-im/wmds/issues/465)
+  * GRIB, BUFR codes are also out for review. The TT-WISMD is working on WIS2 Topic Hierarchies
 * [FT2023-2 issues](https://github.com/wmo-im/wmds/milestone/9)
   * Radiation (Franziska, John)
      * https://github.com/wmo-im/wmds/issues/389
