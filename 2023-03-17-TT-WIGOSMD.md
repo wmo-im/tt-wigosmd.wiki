@@ -6,8 +6,19 @@
 * Secretariat updates (Anna) 
   * [FT2023-1 Proposal is now out for review by NFPs](https://github.com/wmo-im/wmds/issues/465)
 * [FT2023-2 issues](https://github.com/wmo-im/wmds/milestone/9)
-  * https://github.com/wmo-im/wmds/issues/389
-  * 
+  * Radiation (Franziska, John)
+     * https://github.com/wmo-im/wmds/issues/389
+     * https://github.com/wmo-im/wmds/issues/426
+  * Units: https://github.com/wmo-im/wmds/issues/454 (Gao)
+  * Programs: https://github.com/wmo-im/wmds/issues/462 (Anthonin)
+  * Wind: https://github.com/wmo-im/wmds/issues/417 (Gao)
+  * Methods:
+     * https://github.com/wmo-im/wmds/issues/336 (Rainer)
+  * Issues in need for further worked before discussion in the team:
+     * https://github.com/wmo-im/wmds/issues/438
+     * https://github.com/wmo-im/wmds/issues/443
+     * https://github.com/wmo-im/wmds/issues/391
+     * https://github.com/wmo-im/wmds/issues/436 (Juan)
 * WMDR evolution
   * Recombine tables 1-01*, 5-02* https://github.com/wmo-im/wmds/issues/464 (see notes in issue comment field)
 
