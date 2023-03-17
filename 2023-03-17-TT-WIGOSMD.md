@@ -22,7 +22,8 @@
 * WMDR evolution
   * Recombine tables 1-01*, 5-02* https://github.com/wmo-im/wmds/issues/464 (see notes in issue comment field)
 
-
+## Actions
+- [ ] Anna revisit GitHub workflow
  
 ## Next meetings
 * Thursday, 6 April 2023, 13-14:30 UTC
