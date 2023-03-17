@@ -35,7 +35,7 @@
 | Jörg Klausen (Switzerland Chair TT-WIGOSMD) |X|  
 | Tom Kralidis (Canada ET-Metadata Chair) ||  
 | Gao Chen (USA) |X|  
-| Lara Ferrighi (Norway) |X|  
+| Lara Ferrighi (Norway) ||  
 | Rainer Maerz (Germany) ||  
 | Shuli HAN (China) |X|  
 | Juan Bianchi (Argentina) ||
@@ -45,7 +45,7 @@
 |---------------------|---------|
 | Enrico Fucile       ||
 | Anna Milan          |X|
-| David Berry         |X|
+| David Berry         ||
 | Rodica Nitu         ||
 | Lize Anthonin (OceanOPS) |X|  
 | Johanna Korhonen    |X|   
