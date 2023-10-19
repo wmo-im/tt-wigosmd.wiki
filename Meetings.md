@@ -1,5 +1,5 @@
 # 2023
-* [2023.16.11-TT-WIGOSMD](https://github.com/wmo-im/tt-wigosmd/wiki/2023.11.16-TT-WIGOSMD)
+* [2023.11.16-TT-WIGOSMD](https://github.com/wmo-im/tt-wigosmd/wiki/2023.11.16-TT-WIGOSMD)
 * [2023.09.19-TT-WIGOSMD](https://github.com/wmo-im/tt-wigosmd/wiki/2023.09.19-TT-WIGOSMD)
 * [2023.08.29-TT-WIGOSMD](https://github.com/wmo-im/tt-wigosmd/wiki/2023.08.29-TT-WIGOSMD)
 * [2023.08.17-TT-WIGOSMD](https://github.com/wmo-im/tt-wigosmd/wiki/2023.08.17-TT-WIGOSMD)
