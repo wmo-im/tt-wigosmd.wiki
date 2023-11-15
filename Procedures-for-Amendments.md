@@ -1,0 +1,1 @@
+[_Rules of Procedure for Technical Commissions_](https://library.wmo.int/idurl/4/56841) (WMO-No. 1240).
