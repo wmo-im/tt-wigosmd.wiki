@@ -1,7 +1,7 @@
 Copied from [_Rules of Procedure for Technical Commissions_](https://library.wmo.int/idurl/4/56841) (WMO-No. 1240). Annex VII.  
 
 ***
-[[TOC]]
+[[_TOC_]]
 
 **ANNEX VII. PROCEDURES FOR AMENDING THE TECHNICAL REGULATIONS (WMO-NO. 49), THEIR ANNEXES, GUIDES AND OTHER CORRESPONDING NON-REGULATORY PUBLICATIONS**
 
