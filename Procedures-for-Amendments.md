@@ -1,17 +1,13 @@
+# ANNEX VII. PROCEDURES FOR AMENDING THE TECHNICAL REGULATIONS (WMO-NO. 49), THEIR ANNEXES, GUIDES AND OTHER CORRESPONDING NON-REGULATORY PUBLICATIONS
 
-ANNEX VII. PROCEDURES FOR AMENDING THE TECHNICAL
-REGULATIONS (WMO-NO. 49), THEIR ANNEXES, GUIDES AND OTHER CORRESPONDING NON-REGULATORY PUBLICATIONS
-
-
-
-1.	INTRODUCTION
+## 1.	INTRODUCTION
 
 1.1	The present procedures describe the steps involved in drafting, evaluating and approving amendments to the [Technical Regulations](https://library.wmo.int/index.php?lvl=notice_display&id=14073) (WMO-No. 49) and the manuals which are annexes to the Technical Regulations, guides and other corresponding non-regulatory publications.
 
 1.2	An amendment, in the context of these procedures, is any revision of the content of a publication, the addition of a new publication or the discontinuation of an existing publication. Purely editorial modifications that do not change the meaning of the content of a publication may be carried out by the Secretariat at its discretion and are not discussed herein.
 
 
-2.	INITIAL STEPS
+## 2.	INITIAL STEPS
 
 Submission of the initial request
 
@@ -23,7 +19,7 @@ Assessment of the initial request
 whether an amendment is warranted. If it is determined that an amendment is not warranted, no further action is taken.
 
 
-3.	DRAFTING OF THE PROPOSAL FOR AN AMENDMENT BY THE RESPONSIBLE BODY
+## 3.	DRAFTING OF THE PROPOSAL FOR AN AMENDMENT BY THE RESPONSIBLE BODY
 
 3.1	If it is determined that an amendment is warranted, the request is sent to the responsible body standing committee or study group. If the subject of the request does not fall under the responsibility of existing bodies of a technical commission, the request should be considered by the Management Group of the commission, which should decide how to address such a request.
 
@@ -31,9 +27,6 @@ whether an amendment is warranted. If it is determined that an amendment is not 
 
 3.3	The proposal for the amendment shall, at a minimum, contain the following information:
  
-28	RULES OF PROCEDURES FOR TECHNICAL COMMISSIONS
-
-
 (1)	Title and, as applicable, WMO number, relevant volume, part, section, regulation, provision, paragraph or other such subdivision of the publication to which the amendment applies,
 
 (2)	Details of the amendment,
@@ -57,11 +50,11 @@ whether an amendment is warranted. If it is determined that an amendment is not 
 3.5	All related proposals should be combined into one comprehensive proposal.
 
 
-4.	APPROVAL OF THE PROPOSALS FOR AN AMENDMENT
+## 4.	APPROVAL OF THE PROPOSALS FOR AN AMENDMENT
 
 After a proposal for an amendment is drafted, the Secretariat administers its submission for approval. The principal methods for approving a proposal for an amendment are the standard approval procedure and the fast-track approval procedure.
 
-4.1	Standard approval procedure
+### 4.1	Standard approval procedure
 
 4.1.1	The standard approval procedure is the default procedure used to approve a proposal for an amendment to the Technical Regulations (WMO-No. 49) and the manuals which are annexes to the Technical Regulations, guides and other corresponding non-regulatory publications.
 
@@ -85,7 +78,7 @@ at a session or by correspondence. If a member of the commission considers that 
 
 (4)	Congress or the Executive Council shall consider the recommendation of a technical commission and either adopt it or request that the proposal be further revised by the commission.
 
-4.2	Fast-track approval procedure
+### 4.2	Fast-track approval procedure
 
 4.2.1	The fast-track approval procedure, as authorized by the Executive Council (Resolution 12 (EC-68) and Resolution 9 (EC-69)), is applicable to the updating of certain components (designated as technical specifications) of the following manuals: [Manual on Codes](https://library.wmo.int/index.php?lvl=notice_display&id=10684) (WMO-No. 306), [Manual on the Global Telecommunication System](https://library.wmo.int/index.php?lvl=notice_display&id=21811) (WMO-No. 386), [Manual](https://library.wmo.int/index.php?lvl=notice_display&id=12793)
 [on the WMO Integrated Processing and Prediction System](https://library.wmo.int/index.php?lvl=notice_display&id=12793) (WMO-No. 485), [Manual on the WMO](https://library.wmo.int/index.php?lvl=notice_display&id=9254) [Information System](https://library.wmo.int/index.php?lvl=notice_display&id=9254) (WMO-No. 1060), and [Manual on the WMO Integrated Global Observing System](https://library.wmo.int/index.php?lvl=notice_display&id=19223) (WMO-No. 1160).
@@ -102,9 +95,6 @@ at a session or by correspondence. If a member of the commission considers that 
 
 (2)	Once the proposal for an amendment has been submitted to them, the designated focal points or other such designated national authorities with technical competence in the relevant area shall have two months to provide comments. After all comments received have been addressed, the proposal for an amendment shall be submitted to the president of the relevant technical commission.
  
-30	RULES OF PROCEDURES FOR TECHNICAL COMMISSIONS
-
-
 (3)	The president of the relevant technical commission shall consider the proposal for an amendment in consultation with the management group of that technical commission, the president of the other technical commission and the Secretariat, as needed, and shall either request that the proposal be further revised by the responsible body or carry out one of the following actions:
 
 (a)	If the proposal for an amendment concerns a guide or another corresponding non- regulatory publication, the president of the relevant technical commission shall approve the amendment, at which point it shall be considered to be adopted.
@@ -116,7 +106,7 @@ that the proposal be further revised by the responsible body or, on behalf of th
 
 (5)	Upon approval of the proposal for an amendment by the President of WMO, the amendment shall be considered to be adopted, and the Secretariat shall notify the Members of its adoption and of its implementation date.
 
-4.3	Variations on the standard and fast-track approval procedures
+### 4.3	Variations on the standard and fast-track approval procedures
 
 The steps outlined in 4.1 and 4.2 above are the steps customarily followed for the standard approval procedure and the fast-track approval procedure, respectively. In exceptional circumstances, alternative steps are permitted. See the General Regulations in [Basic Documents](https://library.wmo.int/index.php?lvl=notice_display&id=14206) [No. 1](https://library.wmo.int/index.php?lvl=notice_display&id=14206) (WMO-No. 15) and the [Guidelines on the Preparation and Promulgation of the WMO Technical](https://library.wmo.int/index.php?lvl=notice_display&id=15872) [Regulations](https://library.wmo.int/index.php?lvl=notice_display&id=15872) (WMO-No. 1127) for further information.
 
