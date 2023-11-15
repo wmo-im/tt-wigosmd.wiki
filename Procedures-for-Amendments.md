@@ -1,5 +1,7 @@
 Copied from [_Rules of Procedure for Technical Commissions_](https://library.wmo.int/idurl/4/56841) (WMO-No. 1240). Annex VII.  
 
+***
+
 
 **ANNEX VII. PROCEDURES FOR AMENDING THE TECHNICAL REGULATIONS (WMO-NO. 49), THEIR ANNEXES, GUIDES AND OTHER CORRESPONDING NON-REGULATORY PUBLICATIONS**
 
@@ -112,3 +114,6 @@ that the proposal be further revised by the responsible body or, on behalf of th
 ### 4.3	Variations on the standard and fast-track approval procedures
 
 The steps outlined in 4.1 and 4.2 above are the steps customarily followed for the standard approval procedure and the fast-track approval procedure, respectively. In exceptional circumstances, alternative steps are permitted. See the General Regulations in [Basic Documents](https://library.wmo.int/index.php?lvl=notice_display&id=14206) [No. 1](https://library.wmo.int/index.php?lvl=notice_display&id=14206) (WMO-No. 15) and the [Guidelines on the Preparation and Promulgation of the WMO Technical](https://library.wmo.int/index.php?lvl=notice_display&id=15872) [Regulations](https://library.wmo.int/index.php?lvl=notice_display&id=15872) (WMO-No. 1127) for further information.
+
+
+***
