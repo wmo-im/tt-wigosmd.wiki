@@ -68,9 +68,6 @@ After a proposal for an amendment is drafted, the Secretariat administers its su
 
 (2)	The technical commission shall consider the proposal for an amendment at a session or by correspondence and either request that the proposal be further revised by the responsible body or carry out one of the following actions:
  
-ANNEX VII. PROCEDURES FOR AMENDING THE TECHNICAL REGULATIONS (WMO-NO. 49), THEIR	29
-ANNEXES, GUIDES AND OTHER CORRESPONDING NON-REGULATORY PUBLICATIONS
-
 (a)	If the proposal for an amendment concerns a guide or another corresponding non- regulatory publication, the commission shall normally adopt such amendment
 at a session or by correspondence. If a member of the commission considers that publication is not purely technical, at the request of that member the adoption of the publication may be referred to the Executive Council. The commission, at a session or by correspondence, may decide to delegate to the president approval of guides and other corresponding non-regulatory publications, in consultation with the management group of that commission and with other relevant bodies, as needed.
 
