@@ -1,4 +1,4 @@
-Copied from [_Rules of Procedure for Technical Commissions_](https://library.wmo.int/idurl/4/56841) (WMO-No. 1240). Annex VII.  
+Copied from [_Rules of Procedure for Technical Commissions_](https://library.wmo.int/idurl/4/56841) (WMO-No. 1240), Annex VII.  
 
 ***
 
