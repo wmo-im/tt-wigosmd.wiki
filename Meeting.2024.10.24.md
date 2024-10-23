@@ -1,0 +1,43 @@
+## Date/Time
+- Thursday 24 October 2024 11h - 12h30 UTC
+- online
+
+## Invitees
+
+### Team
+|Name | Country/Affiliation | GitHub handle | Attendance |
+|---|---|---|---|
+|Jörg KLAUSEN (Chair)|Switzerland|[@joergklausen](https://github.com/joergklausen)|| 
+|Lance BRAASCH|USA|[@lancebraasch](https://github.com/lancebraasch)||
+|Gao CHEN|USA|[@gaochen-larc](https://github.com/gaochen-larc)||
+|Shuli HAN|China|[@hansl2022](https://github.com/hansl2022)||
+|Paolo LEONI|Italy|[@PaoloLeoniIT](https://github.com/PaoloLeoniIT)||
+|Jon MUNGAI|Kenya|[@TBA](https://github.com/TBA)||
+|Naicker SIVASHNI|South Africa|[@TBA](https://github.com/TBA)||
+|---|---|---|---|
+|Magali KRIEGER|OceanOPS/WMO|[@MKrieger29](https://github.com/orgs/MKrieger29)||
+|Anna MILAN|WMO Secretariat|[@amilan17](https://github.com/orgs/amilan17)||
+
+### Other/Collaborator
+|Name | Country/Affiliation | GitHub handle | Attendance |
+|---|---|---|---|
+|Mathieu BELBEOCH|OceanOPS/WMO|||
+|Dave BERRY|WMO Secretariat|||
+|Johanna KORHONEN|WMO Secretariat|||
+|Samantha LINNERTS|South Africa|||
+|Luis NUNES|WMO Secretariat|||
+|Washington OTIENO|WMO Secretariat|||
+|Thinesh SORNALINGAM|Canada|||
+|Franziska Stürzl|MeteoSwiss|[@fstuerzl](https://github.com/orgs/fstuerzl)||
+|Jitze VAN DER MEULEN|KNMI|[@meulenvd](https://github.com/orgs/meulenvd)||
+
+## Agenda (DRAFT)
+- Introduction (Jörg)
+- review new requests for amendents to WIGOS codes
+- AOB
+
+## Notes
+
+## Next meetings
+- 2025-11-21 12-1h30 UTC (placeholder)
+- 2025-12-19 12-1h30 UTC (placeholder)
