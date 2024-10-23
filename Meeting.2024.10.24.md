@@ -35,6 +35,7 @@
 - Introduction (Jörg)
 - Secretariat updates (Anna)
 - Review new requests for amendents to WIGOS codes
+  - https://github.com/orgs/wmo-im/projects/55/views/1
 - AOB
 
 ## Notes
