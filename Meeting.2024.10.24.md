@@ -33,7 +33,8 @@
 
 ## Agenda (DRAFT)
 - Introduction (Jörg)
-- review new requests for amendents to WIGOS codes
+- Secretariat updates (Anna)
+- Review new requests for amendents to WIGOS codes
 - AOB
 
 ## Notes
