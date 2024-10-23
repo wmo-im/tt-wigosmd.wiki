@@ -37,5 +37,3 @@
 https://github.com/wmo-im/wmds/wiki/Meetings
 
 ---
-
-Meeting page template: https://github.com/wmo-im/tt-wigosmd/wiki/Meeting-YYYY.MM.DD-template
