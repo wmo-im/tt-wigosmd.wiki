@@ -33,7 +33,7 @@
 
 ## Agenda (DRAFT)
 - Introduction (Jörg)
-- Secretariat updates (Anna)
+- Secretariat updates (Anna) - fast-track status and schedules
 - Review new requests for amendments to WIGOS codes, assign responsibilities
   - https://github.com/orgs/wmo-im/projects/55/views/1
 - AOB
