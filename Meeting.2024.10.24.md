@@ -33,7 +33,8 @@
 
 ## Agenda (DRAFT)
 - Introduction (Jörg)
-- Secretariat updates (Anna) - fast-track status and schedules
+- Secretariat updates (Anna) - fast-track status and schedules, ET-WTR request for feedback 
+- ET-WTR updates (Thinesh/Luis?)
 - Review new requests for amendments to WIGOS codes, assign responsibilities
   - https://github.com/orgs/wmo-im/projects/55/views/1
 - AOB
