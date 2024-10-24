@@ -22,14 +22,14 @@
 |Name | Country/Affiliation | GitHub handle | Attendance |
 |---|---|---|---|
 |Mathieu BELBEOCH|OceanOPS/WMO|||
-|Dave BERRY|WMO Secretariat|||
-|Johanna KORHONEN|WMO Secretariat|||
-|Samantha LINNERTS|South Africa|||
-|Luis NUNES|WMO Secretariat|||
-|Washington OTIENO|WMO Secretariat|||
-|Thinesh SORNALINGAM|Canada|||
-|Franziska Stürzl|MeteoSwiss|[@fstuerzl](https://github.com/orgs/fstuerzl)||
-|Jitze VAN DER MEULEN|KNMI|[@meulenvd](https://github.com/orgs/meulenvd)||
+|Dave BERRY|WMO Secretariat/climate/information management/NetCDF|||
+|Johanna KORHONEN|WMO Secretariat/Hyrology|||
+|Samantha LINNERTS|South Africa/ET-WTR|||
+|Luis NUNES|WMO Secretariat/ET-WTR|||
+|Washington OTIENO|WMO Secretariat/hydrology|||
+|Thinesh SORNALINGAM|Canada/ET-WTR|||
+|Franziska Stürzl|MeteoSwiss/Oscar Surface|[@fstuerzl](https://github.com/orgs/fstuerzl)||
+|Jitze VAN DER MEULEN|KNMI/MINT editorial board|[@meulenvd](https://github.com/orgs/meulenvd)||
 
 ## Agenda (DRAFT)
 - Introduction (Jörg)
