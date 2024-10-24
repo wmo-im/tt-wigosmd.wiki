@@ -13,7 +13,7 @@
 |Shuli HAN|China|[@hansl2022](https://github.com/hansl2022)||
 |Paolo LEONI|Italy|[@PaoloLeoniIT](https://github.com/PaoloLeoniIT)||
 |Jon MUNGAI|Kenya|[@TBA](https://github.com/TBA)||
-|Naicker SIVASHNI|South Africa|[@TBA](https://github.com/TBA)||
+|Sivashni NAICKER|South Africa|[@TBA](https://github.com/TBA)||
 |---|---|---|---|
 |Magali KRIEGER|OceanOPS/WMO|[@MKrieger29](https://github.com/orgs/MKrieger29)||
 |Anna MILAN|WMO Secretariat|[@amilan17](https://github.com/orgs/amilan17)||
@@ -34,9 +34,10 @@
 ## Agenda (DRAFT)
 - Introduction (Jörg)
 - Secretariat updates (Anna)
-- Review new requests for amendents to WIGOS codes
+- Review new requests for amendments to WIGOS codes, assign responsibilities
   - https://github.com/orgs/wmo-im/projects/55/views/1
 - AOB
+  - I-ADOPT challenge
 
 ## Notes
 
