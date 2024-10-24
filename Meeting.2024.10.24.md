@@ -43,5 +43,5 @@
 ## Notes
 
 ## Next meetings
-- 2025-11-21 12-1h30 UTC (placeholder)
+- 2025-11-21 12-1h30 UTC
 - 2025-12-19 12-1h30 UTC (placeholder)
