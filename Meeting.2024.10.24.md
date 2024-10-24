@@ -16,7 +16,6 @@
 |Jon MUNGAI|Kenya|[@TBA](https://github.com/TBA)||
 |Sivashni NAICKER|South Africa|[@TBA](https://github.com/TBA)||
 |Jon MUNGAI|Kenya|[@TBA](https://github.com/TBA)||
-
 |---|---|---|---|
 |Magali KRIEGER|OceanOPS/WMO|[@MKrieger29](https://github.com/orgs/MKrieger29)|X|
 |Anna MILAN|WMO Secretariat|[@amilan17](https://github.com/orgs/amilan17)|X|
