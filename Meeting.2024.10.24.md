@@ -11,7 +11,7 @@
 |Lance BRAASCH|USA|[@lancebraasch](https://github.com/lancebraasch)|X|
 |Gao CHEN|USA|[@gaochen-larc](https://github.com/gaochen-larc)|X|
 |Shuli HAN|China|[@hansl2022](https://github.com/hansl2022)||
-|Ann KUMAU|Kenya|[@TBA](https://github.com/TBA)|X|
+|Anne KAMAU|Kenya|[@TBA](https://github.com/TBA)|X|
 |Paolo LEONI|Italy|[@PaoloLeoniIT](https://github.com/PaoloLeoniIT)||
 |Jon MUNGAI|Kenya|[@TBA](https://github.com/TBA)||
 |Sivashni NAICKER|South Africa|[@TBA](https://github.com/TBA)||
