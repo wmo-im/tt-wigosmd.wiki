@@ -20,7 +20,7 @@ MS Teams
 |Magali KRIEGER|OceanOPS/WMO|[@MKrieger29](https://github.com/orgs/MKrieger29)|x|
 |Anna MILAN|WMO Secretariat|[@amilan17](https://github.com/orgs/amilan17)|X|
 
-### Other/Collaborator
+### Guests/contributors
 |Name | Country/Affiliation | GitHub handle | Attendance |
 |---|---|---|---|
 |Mathieu BELBEOCH|OceanOPS/WMO|||
