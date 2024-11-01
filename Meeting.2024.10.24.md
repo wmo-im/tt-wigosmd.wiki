@@ -13,9 +13,8 @@
 |Shuli HAN|China|[@hansl2022](https://github.com/hansl2022)||
 |Anne KAMAU|Kenya|[@TBA](https://github.com/TBA)|X|
 |Paolo LEONI|Italy|[@PaoloLeoniIT](https://github.com/PaoloLeoniIT)||
-|Anna KUMAU|Kenya|[@TBA](https://github.com/TBA)|X|
+|Anna KUMAU|Kenya|[@kamauanne-cpu](https://github.com/kamauanne-cpu)|X|
 |Sivashni NAICKER|South Africa|[@TBA](https://github.com/TBA)|X|
-|Jon MUNGAI|Kenya|[@TBA](https://github.com/TBA)||
 |---|---|---|---|
 |Magali KRIEGER|OceanOPS/WMO|[@MKrieger29](https://github.com/orgs/MKrieger29)|X|
 |Anna MILAN|WMO Secretariat|[@amilan17](https://github.com/orgs/amilan17)|X|
