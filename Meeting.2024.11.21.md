@@ -51,11 +51,12 @@
   - (Gao) measurement quality team there is a need on uncertainties; submitted WIGOS units to NASA with mixed responses and may need some help with comments
   - 
 - Team reviewed issues in progress on the [project board](https://github.com/orgs/wmo-im/projects/55/views/1)
-  - application areas
-  - Schuman unit
-  - Schuman resonances
-  - #549 accumulated precipitation
-  - #551 cloud liquid water path
+  - [#438](https://github.com/wmo-im/wmds/issues/438) application areas
+  - [#548](https://github.com/wmo-im/wmds/issues/548) unit for Schumann resonances
+  - [#554](https://github.com/wmo-im/wmds/issues/554) Schuman resonances
+  - [#549](https://github.com/wmo-im/wmds/issues/549) accumulated precipitation
+  - [#551](https://github.com/wmo-im/wmds/issues/551) cloud liquid water path
+  - [#553](https://github.com/wmo-im/wmds/issues/553) cloud drop effective radius
  
 
 
