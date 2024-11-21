@@ -50,6 +50,12 @@
   - (Joerg) last week there was a joint expert team (within GAW) with discussions on data management
   - (Gao) measurement quality team there is a need on uncertainties; submitted WIGOS units to NASA with mixed responses and may need some help with comments
   - 
+- Team reviewed issues in progress on the [project board](https://github.com/orgs/wmo-im/projects/55/views/1)
+  - application areas
+  - Schuman unit
+  - Schuman resonances
+  - #549 accumulated precipitation
+ 
 
 
 
