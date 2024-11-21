@@ -55,6 +55,7 @@
   - Schuman unit
   - Schuman resonances
   - #549 accumulated precipitation
+  - #551 cloud liquid water path
  
 
 
