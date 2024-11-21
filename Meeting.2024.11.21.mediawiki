@@ -51,7 +51,7 @@
 - Joerg described the new agenda item for reports from other teams as relevant
   - (Joerg) last week there was a joint expert team (within GAW) with discussions on data management
   - (Gao) measurement quality team there is a need on uncertainties; submitted WIGOS units to NASA with mixed responses and may need some help with comments
-  - 
+- Jeff Key introduced himself and the proposals from GCW on sea-ice. See presentation: [sea-ice-variables-for-OSCAR_TT-WIGOSMD_21nov2024.pptx](https://github.com/user-attachments/files/17847563/sea-ice-variables-for-OSCAR_TT-WIGOSMD_21nov2024.pptx)
 - Team reviewed issues in progress on the [project board](https://github.com/orgs/wmo-im/projects/55/views/1)
   - [#438](https://github.com/wmo-im/wmds/issues/438) application areas
   - [#548](https://github.com/wmo-im/wmds/issues/548) unit for Schumann resonances
