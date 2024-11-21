@@ -33,10 +33,12 @@
 |Jitze VAN DER MEULEN|KNMI/MINT editorial board|[@meulenvd](https://github.com/orgs/meulenvd)||
 
 ## Agenda (DRAFT)
-- Introduction (Jörg)
+- Open (Jörg)
 - Secretariat updates (Anna) - fast-track status
 - Previous [actions](https://github.com/wmo-im/tt-wigosmd/wiki/Meeting.2024.10.24#actions)
+- Reports from other teams as relevant (ET-WTR, ET-EOSDE, TT-WISMD...)
 - Review new requests for amendments to WIGOS codes and assign responsibilities, review status of amendments in progress
+  - Jeff Keys introduce proposals for sea-ice variables
   - https://github.com/orgs/wmo-im/projects/55/views/1
 - AOB
 
