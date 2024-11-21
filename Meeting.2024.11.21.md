@@ -46,9 +46,9 @@
 - AOB
 
 ## Notes
-- Joerg commenced with the meeting
-- Anna reported that FT2024-2 proposals were approved
-- Joerg described the new agenda item for reports from other teams as relevant
+- Joerg commenced the meeting with welcoming remarks
+- Anna reported that FT2024-2 proposals were approved and proposals for FT2025-1 should be ready mid to end of January
+- Joerg introduced the new agenda item for reports from other teams as relevant
   - (Joerg) last week there was a joint expert team (within GAW) with discussions on data management
   - (Gao) measurement quality team there is a need on uncertainties; submitted WIGOS units to NASA with mixed responses and may need some help with comments
 - Jeff Key introduced himself and the proposals from GCW on sea-ice. See presentation: [sea-ice-variables-for-OSCAR_TT-WIGOSMD_21nov2024.pptx](https://github.com/user-attachments/files/17847563/sea-ice-variables-for-OSCAR_TT-WIGOSMD_21nov2024.pptx)
@@ -59,12 +59,8 @@
   - [#549](https://github.com/wmo-im/wmds/issues/549) accumulated precipitation
   - [#551](https://github.com/wmo-im/wmds/issues/551) cloud liquid water path
   - [#553](https://github.com/wmo-im/wmds/issues/553) cloud drop effective radius
- 
-
-
-
-### ACTIONS
+- There was a discussion on the relationship proposals for ET-EOSDE and TT-WIGOSMD
 
 ## Next meetings
-- 2024-12-19 12-13h30 UTC (to be rescheduled)
+- 2024-12-13 12-13h30 UTC
 - 2025-01-16 12-13h30 UTC (placeholder)
