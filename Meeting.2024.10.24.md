@@ -58,7 +58,7 @@
 
 ### ACTIONS
 - [ ] OceanOps (or Anna?) to open an issue requesting the implemention of “experimental” codes for programs
-- [ ] OceanOps to open an issue on the challenge of assigning territories for buoys and ships
+- [X] OceanOps to open an issue on the challenge of assigning territories for buoys and ships
 
 ## Next meetings
 - 2025-11-21 12-1h30 UTC
