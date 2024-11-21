@@ -32,6 +32,8 @@
 |Jitze VAN DER MEULEN|KNMI / MINT editorial board|[@meulenvd](https://github.com/orgs/meulenvd)|X|
 |Jeff KEY||X|
 |Ran ZHANG|WMO Secretariat / Cryosphere|---|X|
+|Kruno PREMEC|WMO Secretariat / ET-EOSDE|---|X|
+
 
 ## Agenda (DRAFT)
 - Open (Jörg)
