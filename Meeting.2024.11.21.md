@@ -45,6 +45,13 @@
 
 ## Notes
 - Joerg commenced with the meeting
+- Anna reported that FT2024-2 proposals were approved
+- Joerg described the new agenda item for reports from other teams as relevant
+  - (Joerg) last week there was a joint expert team (within GAW) with discussions on data management
+  - (Gao) measurement quality team there is a need on uncertainties; submitted WIGOS units to NASA with mixed responses and may need some help with comments
+  - 
+
+
 
 ### ACTIONS
 
