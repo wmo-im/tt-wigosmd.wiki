@@ -7,33 +7,31 @@
 ### Team
 |Name | Country/Affiliation | GitHub handle | Attendance |
 |---|---|---|---|
-|Jörg KLAUSEN (Chair)|Switzerland|[@joergklausen](https://github.com/joergklausen)|| 
+|Jörg KLAUSEN (Chair)|Switzerland|[@joergklausen](https://github.com/joergklausen)|X| 
 |Lance BRAASCH|USA|[@lancebraasch](https://github.com/lancebraasch)||
-|Gao CHEN|USA|[@gaochen-larc](https://github.com/gaochen-larc)||
-|Shuli HAN|China|[@hansl2022](https://github.com/hansl2022)||
-|Anne KAMAU|Kenya|[@kamauanne-cpu](https://github.com/kamauanne-cpu)||
+|Gao CHEN|USA|[@gaochen-larc](https://github.com/gaochen-larc)|X|
+|Shuli HAN|China|[@hansl2022](https://github.com/hansl2022)|X|
+|Anne KAMAU|Kenya|[@kamauanne-cpu](https://github.com/kamauanne-cpu)|X|
 |Paolo LEONI|Italy|[@PaoloLeoniIT](https://github.com/PaoloLeoniIT)||
-|Anna KUMAU|Kenya|[@kamauanne-cpu](https://github.com/kamauanne-cpu)||
 |Sivashni NAICKER|South Africa|[@TBA](https://github.com/TBA)||
 |---|---|---|---|
-|Magali KRIEGER|OceanOPS/WMO|[@MKrieger29](https://github.com/orgs/MKrieger29)||
-|Anna MILAN|WMO Secretariat|[@amilan17](https://github.com/orgs/amilan17)||
+|Magali KRIEGER|OceanOPS/WMO|[@MKrieger29](https://github.com/orgs/MKrieger29)|X|
+|Anna MILAN|WMO Secretariat|[@amilan17](https://github.com/orgs/amilan17)|X|
 
 ### Guests/contributors
 |Name | Country/Affiliation | GitHub handle | Attendance |
 |---|---|---|---|
 |Mathieu BELBEOCH|OceanOPS / WMO|||
-|Dave BERRY|WMO Secretariat/climate/information management/NetCDF|||
+|Dave BERRY|WMO Secretariat/climate/information management/NetCDF||X|
 |Johanna KORHONEN|WMO Secretariat / Hydrology|||
 |Samantha LINNERTS|South Africa / ET-WTR|||
 |Luis NUNES|WMO Secretariat / ET-WTR|||
 |Washington OTIENO|WMO Secretariat / Hydrology|||
 |Thinesh SORNALINGAM|Canada / ET-WTR|||
-|Franziska Stürzl|MeteoSwiss / Oscar Surface|[@fstuerzl](https://github.com/orgs/fstuerzl)||
-|Jitze VAN DER MEULEN|KNMI / MINT editorial board|[@meulenvd](https://github.com/orgs/meulenvd)||
-|Jeff KEY|||
+|Franziska Stürzl|MeteoSwiss / Oscar Surface|[@fstuerzl](https://github.com/orgs/fstuerzl)|X|
+|Jitze VAN DER MEULEN|KNMI / MINT editorial board|[@meulenvd](https://github.com/orgs/meulenvd)|X|
+|Jeff KEY||X|
 |Ran ZHANG|WMO Secretariat / Cryosphere|---||
-
 
 ## Agenda (DRAFT)
 - Open (Jörg)
