@@ -38,7 +38,7 @@
 - Open (Jörg)
 - Secretariat updates (Anna) - code management and relationships to other systems
 - Updates from other teams as relevant (ET-WTR, ET-EOSDE, TT-WISMD...)
-- Review the status of amendments in progress
+- Review the status of amendments in progress (https://github.com/orgs/wmo-im/projects/55)
   - AOB
 
 ## Notes
