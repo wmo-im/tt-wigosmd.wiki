@@ -1,0 +1,47 @@
+## Date/Time
+- Thursday 13 December 2024 11h - 12h30 UTC
+- online
+
+## Invitees
+
+### Team
+|Name | Country/Affiliation | GitHub handle | Attendance |
+|---|---|---|---|
+|Jörg KLAUSEN (Chair)|Switzerland|[@joergklausen](https://github.com/joergklausen)|| 
+|Lance BRAASCH|USA|[@lancebraasch](https://github.com/lancebraasch)||
+|Gao CHEN|USA|[@gaochen-larc](https://github.com/gaochen-larc)||
+|Shuli HAN|China|[@hansl2022](https://github.com/hansl2022)||
+|Anne KAMAU|Kenya|[@kamauanne-cpu](https://github.com/kamauanne-cpu)||
+|Paolo LEONI|Italy|[@PaoloLeoniIT](https://github.com/PaoloLeoniIT)||
+|Sivashni NAICKER|South Africa|[@TBA](https://github.com/TBA)||
+|---|---|---|---|
+|Magali KRIEGER|OceanOPS/WMO|[@MKrieger29](https://github.com/orgs/MKrieger29)||
+|Anna MILAN|WMO Secretariat|[@amilan17](https://github.com/orgs/amilan17)||
+
+### Guests/contributors
+|Name | Country/Affiliation | GitHub handle | Attendance |
+|---|---|---|---|
+|Mathieu BELBEOCH|OceanOPS / WMO|||
+|Dave BERRY|WMO Secretariat/climate/information management/NetCDF|||
+|Johanna KORHONEN|WMO Secretariat / Hydrology|||
+|Samantha LINNERTS|South Africa / ET-WTR|||
+|Luis NUNES|WMO Secretariat / ET-WTR|||
+|Washington OTIENO|WMO Secretariat / Hydrology|||
+|Thinesh SORNALINGAM|Canada / ET-WTR|||
+|Franziska Stürzl|MeteoSwiss / Oscar Surface|[@fstuerzl](https://github.com/orgs/fstuerzl)||
+|Jitze VAN DER MEULEN|KNMI / MINT editorial board|[@meulenvd](https://github.com/orgs/meulenvd)||
+|Jeff KEY|GCW|||
+|Ran ZHANG|WMO Secretariat / Cryosphere|---||
+|Kruno PREMEC|WMO Secretariat / ET-EOSDE|---||
+
+## Agenda (DRAFT)
+- Open (Jörg)
+- Secretariat updates (Anna) - code management and relationships to other systems
+- Reports from other teams as relevant (ET-WTR, ET-EOSDE, TT-WISMD...)
+- Review status of amendments in progress
+  - AOB
+
+## Notes
+
+## Next meetings
+- 2025-01-16 12-13h30 UTC (placeholder)
