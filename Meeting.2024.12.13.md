@@ -37,8 +37,8 @@
 ## Agenda (DRAFT)
 - Open (Jörg)
 - Secretariat updates (Anna) - code management and relationships to other systems
-- Reports from other teams as relevant (ET-WTR, ET-EOSDE, TT-WISMD...)
-- Review status of amendments in progress
+- Updates from other teams as relevant (ET-WTR, ET-EOSDE, TT-WISMD...)
+- Review the status of amendments in progress
   - AOB
 
 ## Notes
