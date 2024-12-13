@@ -52,6 +52,9 @@
    - (Jörg) GAW/ET-ACDM: working on proposal to re-link GAW DCs to GAWSIS-OSCAR/Surface. In the process, previous vocabulary work related to atmospheric composition will most certainly come up.
    - (Jörg) OGC OMS SWG: Logical model for OMS proposed to simplify OMS-compliant domain models. This will affect the WMDR2.0 model on the UML level, hopefully also increasing the momentum for that work. Support by TT-WIGOSMD members _most_ welcome.
    - (Thinesh) TT-WOT developing a work plan and talked about how WIS/WIGOS metadata can be integrated through references to facility set in WIS metadata. Question from TT-WOT on how to create linkage to WIS datasets from WIGOS metadata. There is a detailed plan for adding hydro stations to OSCAR/Surface 
+   - (Luis) ET-WTR and SC-ON are figuring out how to respond to deprecations of values in data policy codelist and application areas codelist. 
+
+ 
 - Review the status of amendments [in progress](https://github.com/orgs/wmo-im/projects/55/views/2?filterQuery=status%3A%22In+progress%22) 
 - Review [new issues](https://github.com/orgs/wmo-im/projects/55/views/2?filterQuery=status%3ASubmitted)
 - AOB
