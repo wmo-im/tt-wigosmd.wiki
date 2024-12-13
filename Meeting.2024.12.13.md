@@ -55,9 +55,9 @@
    - (Luis) ET-WTR and SC-ON are figuring out how to respond to deprecations of values in the data policy code list and application areas code list. 
    - (Jörg) TT on Metadata Alignment can look at linking to datasets from WIGOS metadata; @ Thinesh - Does the ET-WTR coordinate with ET-EOSDE on requirements? @ Luis - is there a WMO group that can look at how to address data policy?  
    - (Anne) planning to create an issue on GitHub for some problems with registering stations with CO2 and CH4... (Jörg) through GAW work requested registration of stations in Kenya; Anne can help network with other experts to help define the problem for submitting issues in GitHub. After the issue is registered, the team can discuss; 
-- Review the status of amendments [in progress](https://github.com/orgs/wmo-im/projects/55/views/2?filterQuery=status%3A%22In+progress%22)
-  - Table 9-02 Data policy: deprecate legacy codes?
- [#559](https://github.com/wmo-im/wmds/issues/559) 
+- The team briefly reviewed the status of amendments [in progress](https://github.com/orgs/wmo-im/projects/55/views/2?filterQuery=status%3A%22In+progress%22)
+![image](https://github.com/user-attachments/assets/51a098a9-5889-494e-848d-b05ab5cc230d)
+
 - AOB - next meeting date and time confirmed. All are invited to provide comments on the issues. 
 
 ## Next meetings
