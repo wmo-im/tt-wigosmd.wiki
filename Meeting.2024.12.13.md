@@ -44,6 +44,14 @@
 - AOB
 
 ## Notes
+- Open (Jörg)
+- Secretariat updates (Anna) - Task Team on Metadata Alignment, Code management, coordination with ET-EOSDE, 
+- Updates from other teams as relevant (ET-WTR, ET-EOSDE, TT-WISMD, GAW/ET-ACDM, OGC OMS SWG, ...)
+   - GAW/ET-ACDM: working on proposal to re-link GAW DCs to GAWSIS-OSCAR/Surface. In the process, previous vocabulary work related to atmospheric composition will most certainly come up.
+   - OGC OMS SWG: Logical model for OMS proposed to simplify OMS-compliant domain models. This will affect the WMDR2.0 model on the UML level, hopefully also increasing the momentum for that work. Support by TT-WIGOSMD members _most_ welcome.
+- Review the status of amendments [in progress](https://github.com/orgs/wmo-im/projects/55/views/2?filterQuery=status%3A%22In+progress%22) 
+- Review [new issues](https://github.com/orgs/wmo-im/projects/55/views/2?filterQuery=status%3ASubmitted)
+- AOB
 
 ## Next meetings
 - 2025-01-16 12-13h30 UTC (placeholder)
