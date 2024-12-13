@@ -1,4 +1,5 @@
 # 2024
+* [2024.12.13](https://github.com/wmo-im/tt-wigosmd/wiki/Meeting.2024.12.13)
 * [2024.11.21](https://github.com/wmo-im/tt-wigosmd/wiki/Meeting.2024.11.21)
 * [2024.10.24](https://github.com/wmo-im/tt-wigosmd/wiki/Meeting.2024.10.24)
 * [2024 09 20 Kickoff Meeting](https://github.com/wmo-im/tt-wigosmd/wiki/Meeting.2024.09.20)
