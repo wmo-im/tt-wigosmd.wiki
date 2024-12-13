@@ -62,4 +62,4 @@
 - AOB
 
 ## Next meetings
-- 2025-01-16 12-13h30 UTC (placeholder)
+- 2025-01-16 12-13h30 UTC
