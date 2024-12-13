@@ -1,5 +1,5 @@
 ## Date/Time
-- Thursday 13 December 2024 11h - 12h30 UTC
+- Thursday 13 December 2024 12h - 13h30 UTC
 - online
 
 ## Invitees
@@ -36,10 +36,11 @@
 
 ## Agenda (DRAFT)
 - Open (Jörg)
-- Secretariat updates (Anna) - code management and relationships to other systems
+- Secretariat updates (Anna) - Task Team on Metadata Alignment, Code management, coordination with ET-EOSDE, 
 - Updates from other teams as relevant (ET-WTR, ET-EOSDE, TT-WISMD...)
 - Review the status of amendments in progress (https://github.com/orgs/wmo-im/projects/55)
-  - AOB
+  - 
+- AOB
 
 ## Notes
 
