@@ -2,7 +2,24 @@
 - Thursday 16 January 2025 12h - 13h30 UTC
 - online
 
-## Invitees
+
+## Agenda (DRAFT)
+- Open (Jörg)
+- Secretariat updates (Anna)
+- Updates from other teams as relevant 
+   - ET-WTR/TT-WOT (Thinesh)
+   - GAW/ET-ACDM (Jörg)
+   - OGC OMS SWG (Jörg)
+- Review the status of amendments [in progress](https://github.com/orgs/wmo-im/projects/55/views/2?filterQuery=status%3A%22In+progress%22) 
+- Review [new issues](https://github.com/orgs/wmo-im/projects/55/views/2?filterQuery=status%3ASubmitted)
+- AOB
+
+## Notes
+
+## Next meetings
+- 2025-02-21 12-13h30 UTC - TBC
+
+## Invitees and attendance
 
 ### Team
 |Name | Country/Affiliation | GitHub handle | Attendance |
@@ -33,19 +50,3 @@
 |Jeff KEY|GCW|||
 |Ran ZHANG|WMO Secretariat / Cryosphere|---||
 |Kruno PREMEC|WMO Secretariat / ET-EOSDE|---||
-
-## Agenda (DRAFT)
-- Open (Jörg)
-- Secretariat updates (Anna)
-- Updates from other teams as relevant 
-   - ET-WTR/TT-WOT (Thinesh)
-   - GAW/ET-ACDM (Jörg)
-   - OGC OMS SWG (Jörg)
-- Review the status of amendments [in progress](https://github.com/orgs/wmo-im/projects/55/views/2?filterQuery=status%3A%22In+progress%22) 
-- Review [new issues](https://github.com/orgs/wmo-im/projects/55/views/2?filterQuery=status%3ASubmitted)
-- AOB
-
-## Notes
-
-## Next meetings
-- 2025-02-21 12-13h30 UTC - TBC
