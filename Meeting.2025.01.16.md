@@ -10,8 +10,8 @@
    - ET-WTR/TT-WOT (Thinesh)
    - GAW/ET-ACDM (Jörg)
    - OGC OMS SWG (Jörg)
+- Presentation of [new issues](https://github.com/orgs/wmo-im/projects/55/views/2?filterQuery=status%3ASubmitted) - Belen/Champika
 - Review the status of amendments [in progress](https://github.com/orgs/wmo-im/projects/55/views/2?filterQuery=status%3A%22In+progress%22) 
-- Review [new issues](https://github.com/orgs/wmo-im/projects/55/views/2?filterQuery=status%3ASubmitted)
 - AOB
 
 ## Notes
