@@ -4,9 +4,9 @@
 
 
 ## Agenda (DRAFT)
-- Open (Jörg)
-- Secretariat updates (Anna)
-- Updates from other teams as relevant 
+- Open (Jörg) (5')
+- Secretariat updates (Anna) (5')
+- Updates from other teams as relevant (15')
    - ET-WTR/TT-WOT (Thinesh)
    - GAW/ET-ACDM (Jörg)
    - OGC OMS SWG (Jörg)
