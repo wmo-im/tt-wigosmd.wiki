@@ -5,7 +5,7 @@
 
 ## Agenda (DRAFT)
 - Open (Jörg) (5')
-- Secretariat updates (Anna) (5')
+- Secretariat updates (Anna) (5') - fast-track schedule
 - Updates from other teams as relevant (15' max)
    - ET-WTR/TT-WOT (Thinesh)
    - ~GAW/ET-ACDM (Jörg)~ no news
