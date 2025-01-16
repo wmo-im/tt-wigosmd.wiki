@@ -23,7 +23,7 @@
 - other updates 
    - Joerg noted that there is a logical model is being developed in a SWIG for the OGC OMS standard; Joerg noted that the I-Adopt community scheduled a meeting in March;
    - Gao noted that NASA is working on adopting WIGOS units and will resubmit a revised document; AGU proposals are due in March, and it would be good to have something there for WIGOSMD;
-- Champika introduced new oceanographic proposals - see PPT: [sea-ice-variables-for-OSCAR_TT-WIGOSMD_21nov2024.pptx](https://github.com/user-attachments/files/18439311/sea-ice-variables-for-OSCAR_TT-WIGOSMD_21nov2024.pptx)
+- Champika introduced an overview of the [new issues](https://github.com/orgs/wmo-im/projects/55/views/2?filterQuery=status%3ASubmitted) for oceanographic proposals - see PPT: [sea-ice-variables-for-OSCAR_TT-WIGOSMD_21nov2024.pptx](https://github.com/user-attachments/files/18439311/sea-ice-variables-for-OSCAR_TT-WIGOSMD_21nov2024.pptx)
 - 
 
 ## Next meetings
