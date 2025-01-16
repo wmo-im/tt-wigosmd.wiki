@@ -19,7 +19,7 @@
 
 ## Notes
 - Joerg opened the meeting and invited Belen to introduce herself, as well all team members; 
-- 
+- Champika introduced new oceanographic proposals (see PPT) 
 
 ## Next meetings
 - 2025-02-21 12-13h30 UTC - TBC
