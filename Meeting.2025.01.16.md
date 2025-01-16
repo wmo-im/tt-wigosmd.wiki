@@ -27,16 +27,16 @@
 ### Team
 |Name | Country/Affiliation | GitHub handle | Attendance |
 |---|---|---|---|
-|Jörg KLAUSEN (Chair)|Switzerland|[@joergklausen](https://github.com/joergklausen)|| 
+|Jörg KLAUSEN (Chair)|Switzerland|[@joergklausen](https://github.com/joergklausen)|X| 
 |Lance BRAASCH|USA|[@lancebraasch](https://github.com/lancebraasch)||
-|Gao CHEN|USA|[@gaochen-larc](https://github.com/gaochen-larc)||
-|Shuli HAN|China|[@hansl2022](https://github.com/hansl2022)||
-|Anne KAMAU|Kenya|[@kamauanne-cpu](https://github.com/kamauanne-cpu)||
-|Paolo LEONI|Italy|[@PaoloLeoniIT](https://github.com/PaoloLeoniIT)||
+|Gao CHEN|USA|[@gaochen-larc](https://github.com/gaochen-larc)|X|
+|Shuli HAN|China|[@hansl2022](https://github.com/hansl2022)|X|
+|Anne KAMAU|Kenya|[@kamauanne-cpu](https://github.com/kamauanne-cpu)|X|
+|Paolo LEONI|Italy|[@PaoloLeoniIT](https://github.com/PaoloLeoniIT)|X|
 |Sivashni NAICKER|South Africa|[@TBA](https://github.com/TBA)||
 |---|---|---|---|
-|Magali KRIEGER|OceanOPS/WMO|[@MKrieger29](https://github.com/orgs/MKrieger29)||
-|Anna MILAN|WMO Secretariat|[@amilan17](https://github.com/orgs/amilan17)||
+|Magali KRIEGER|OceanOPS/WMO|[@MKrieger29](https://github.com/orgs/MKrieger29)|X|
+|Anna MILAN|WMO Secretariat|[@amilan17](https://github.com/orgs/amilan17)|X|
 
 ### Guests/contributors
 |Name | Country/Affiliation | GitHub handle | Attendance |
@@ -53,3 +53,5 @@
 |Jeff KEY|GCW|||
 |Ran ZHANG|WMO Secretariat / Cryosphere|---||
 |Kruno PREMEC|WMO Secretariat / ET-EOSDE|---||
+|Belen Martin MIGUEZ|WMO / GCOS||X|
+|Champika GALLAGE|WMO / Ocean||x|
