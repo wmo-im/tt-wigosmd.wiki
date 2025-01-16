@@ -28,7 +28,7 @@
  -- #438
 
 ## Next meetings
-- 2025-02-21 12-13h30 UTC - TBC
+- 2025-02-20 12-13h30 UTC
 
 ## Invitees and attendance
 
@@ -57,7 +57,7 @@
 |Washington OTIENO|WMO Secretariat / Hydrology||X|
 |Thinesh SORNALINGAM|Canada / ET-WTR||X|
 |Franziska Stürzl|MeteoSwiss / Oscar Surface|[@fstuerzl](https://github.com/orgs/fstuerzl)|X|
-|Jitze VAN DER MEULEN|KNMI / MINT editorial board|[@meulenvd](https://github.com/orgs/meulenvd)||
+|Jitze VAN DER MEULEN|KNMI / MINT editorial board|[@meulenvd](https://github.com/orgs/meulenvd)|X|
 |Jeff KEY|GCW|||
 |Ran ZHANG|WMO Secretariat / Cryosphere|---||
 |Kruno PREMEC|WMO Secretariat / ET-EOSDE|---||
