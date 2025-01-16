@@ -18,6 +18,8 @@
 - AOB
 
 ## Notes
+- Joerg opened the meeting and invited Belen to introduce herself, as well all team members; 
+- 
 
 ## Next meetings
 - 2025-02-21 12-13h30 UTC - TBC
@@ -47,8 +49,8 @@
 |Samantha LINNERTS|South Africa / ET-WTR|||
 |Luis NUNES|WMO Secretariat / ET-WTR|||
 |Washington OTIENO|WMO Secretariat / Hydrology|||
-|Thinesh SORNALINGAM|Canada / ET-WTR|||
-|Franziska Stürzl|MeteoSwiss / Oscar Surface|[@fstuerzl](https://github.com/orgs/fstuerzl)||
+|Thinesh SORNALINGAM|Canada / ET-WTR||X|
+|Franziska Stürzl|MeteoSwiss / Oscar Surface|[@fstuerzl](https://github.com/orgs/fstuerzl)|X|
 |Jitze VAN DER MEULEN|KNMI / MINT editorial board|[@meulenvd](https://github.com/orgs/meulenvd)||
 |Jeff KEY|GCW|||
 |Ran ZHANG|WMO Secretariat / Cryosphere|---||
