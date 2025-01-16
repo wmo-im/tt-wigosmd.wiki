@@ -18,8 +18,10 @@
 - AOB
 
 ## Notes
-- Joerg opened the meeting and invited Belen to introduce herself, as well all team members; 
-- Champika introduced new oceanographic proposals (see PPT) 
+- Joerg opened the meeting and invited Belen to introduce herself, as well all the team members; 
+- Anna noted that this is the last scheduled meeting for FT2025-1 proposals;
+- Champika introduced new oceanographic proposals - see PPT: [sea-ice-variables-for-OSCAR_TT-WIGOSMD_21nov2024.pptx](https://github.com/user-attachments/files/18439311/sea-ice-variables-for-OSCAR_TT-WIGOSMD_21nov2024.pptx)
+
 
 ## Next meetings
 - 2025-02-21 12-13h30 UTC - TBC
