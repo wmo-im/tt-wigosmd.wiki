@@ -7,11 +7,14 @@
 - Open (Jörg) (5')
 - Secretariat updates (Anna) (5') - fast-track schedule
 - Updates from other teams as relevant (15' max)
-   - ET-WTR/TT-WOT (Thinesh)
+   - ~ET-WTR/TT-WOT (Thinesh)~ no news
    - ~GAW/ET-ACDM (Jörg)~ no news
    - OGC OMS SWG (Jörg)
 - Presentation of [new issues](https://github.com/orgs/wmo-im/projects/55/views/2?filterQuery=status%3ASubmitted) - Belen/Champika
-- Review the status of amendments [in progress](https://github.com/orgs/wmo-im/projects/55/views/2?filterQuery=status%3A%22In+progress%22) 
+- Review FT2025-1 proposals: https://github.com/wmo-im/wmds/milestone/13
+- Review other issues if there is time: 
+  - [Clarify the meaning of Territory](https://github.com/wmo-im/wmds/issues/557)
+  - [2-02 Program/network affiliation: path updates for some existing GOOS programs](https://github.com/wmo-im/wmds/issues/525)
 - AOB
 
 ## Notes
