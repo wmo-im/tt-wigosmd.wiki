@@ -10,7 +10,8 @@
    - GAW/ET-ACDM (Jörg)
    - OGC OMS SWG (Jörg)
    - Other
-- Review and assign new issues
+- Review and assign [new issues](https://github.com/orgs/wmo-im/projects/55/views/2?filterQuery=status%3ASubmitted): 
+- Review the status of issues [in progress](https://github.com/orgs/wmo-im/projects/55/views/3): 
 - Review other issues if there is time: 
   - [Clarify the meaning of Territory](https://github.com/wmo-im/wmds/issues/557)
   - [2-02 Program/network affiliation: path updates for some existing GOOS programs](https://github.com/wmo-im/wmds/issues/525)
