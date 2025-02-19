@@ -11,7 +11,6 @@
    - OGC OMS SWG (Jörg)
    - Other
 - Review and assign new issues
-  - 
 - Review other issues if there is time: 
   - [Clarify the meaning of Territory](https://github.com/wmo-im/wmds/issues/557)
   - [2-02 Program/network affiliation: path updates for some existing GOOS programs](https://github.com/wmo-im/wmds/issues/525)
