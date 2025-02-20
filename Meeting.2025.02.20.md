@@ -25,6 +25,8 @@
   - Washington: struggling with identifying a station type for groundwater; Joerg recommends using landFixed or landMobile or open an issue with a proposal; Gao recommends updating the definitions to incorporate groundwater; Johanna reiterated that existing codes could work with an updated definition; 
 - The team reviewed the following issues that are in progress (see notes in comments)
   - https://github.com/wmo-im/wmds/issues/550 - water vapour mixing ratio
+  - https://github.com/wmo-im/wmds/issues/549 - accumulated precipitation
+  - https://github.com/wmo-im/wmds/issues/554 - Schumann Resonances units
 
 ## Next meeting
 - 20 March 2025 12-13h30 UTC
