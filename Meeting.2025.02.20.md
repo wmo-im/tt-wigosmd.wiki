@@ -19,11 +19,12 @@
 - Joerg opened the meeting with a warm welcome and welcomed Rosie from the WMO Secretariat
 - Anna provided a status update on the fast-track proposals
 - Jeff provided an overview of the sea ice proposals
+- Thinesh provided an update - he will aggregate new requirements from OSCAR/Surface and bring to this team for FT2025-2; Joerg asked Thinesh to follow up with updates that haven't been introduced in the O/S yet;
 
 ## Next meeting
 - 20 March 2025 12-13h30 UTC
 
-## Invitees and attendance
+## Invitees ;attendance
 
 ### Team
 |Name | Country/Affiliation | GitHub handle | Attendance |
