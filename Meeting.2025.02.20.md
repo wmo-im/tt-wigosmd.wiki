@@ -19,7 +19,10 @@
 - Joerg opened the meeting with a warm welcome and welcomed Rosie from the WMO Secretariat
 - Anna provided a status update on the fast-track proposals
 - Jeff provided an overview of the sea ice proposals
-- Thinesh provided an update - he will aggregate new requirements from OSCAR/Surface and bring to this team for FT2025-2; Joerg asked Thinesh to follow up with updates that haven't been introduced in the O/S yet;
+- Updates
+  - Thinesh said he will aggregate new requirements from OSCAR/Surface and bring to this team for FT2025-2; Joerg asked Thinesh to follow up with updates that haven't been introduced in the O/S yet;
+  - Gao and Joerg will attend an I-Adopt workshop in March; Washington noted that Phillipe from hydrology will be attending too
+  - Washington: struggling with identifying a station type for groundwater; Joerg recommends using landFixed or landMobile or open an issue with a proposal; Gao recommends updating the definitions to incorporate groundwater; 
 
 ## Next meeting
 - 20 March 2025 12-13h30 UTC
