@@ -2,7 +2,7 @@
 - Thursday 20 February 2025 12h - 13h30 UTC
 - online
 
-## Agenda (DRAFT)
+## Agenda
 - Open (Jörg) (5')
 - Secretariat updates (Anna) (5') -
 - [Cryosphere/ocean issues](https://github.com/wmo-im/wmds/issues?q=is%3Aissue%20state%3Aopen%20author%3Ajeffrkey) (Jeff Key)
