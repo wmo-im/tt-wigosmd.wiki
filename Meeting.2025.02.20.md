@@ -27,7 +27,8 @@
   - https://github.com/wmo-im/wmds/issues/550 - water vapour mixing ratio
   - https://github.com/wmo-im/wmds/issues/549 - accumulated precipitation
   - https://github.com/wmo-im/wmds/issues/554 - Schumann Resonances units
-
+  - https://github.com/wmo-im/wmds/issues/551 - cloud liquid water path
+  - 
 ## Next meeting
 - 20 March 2025 12-13h30 UTC
 
