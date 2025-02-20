@@ -42,17 +42,17 @@
 |Name | Country/Affiliation | GitHub handle | Attendance |
 |---|---|---|---|
 |Regina Rasmin|ET-EOSDE coordinator|---|---|
-|Mathieu BELBEOCH|OceanOPS / WMO|||
+|Mathieu BELBEOCH|OceanOPS / WMO||X|
 |Dave BERRY|WMO Secretariat/climate/information management/NetCDF|||
 |Johanna KORHONEN|WMO Secretariat / Hydrology|||
 |Samantha LINNERTS|South Africa / ET-WTR|||
 |Luis NUNES|WMO Secretariat / ET-WTR|||
 |Washington OTIENO|WMO Secretariat / Hydrology|||
-|Thinesh SORNALINGAM|Canada / ET-WTR|||
+|Thinesh SORNALINGAM|Canada / ET-WTR||X|
 |Franziska Stürzl|MeteoSwiss / Oscar Surface|[@fstuerzl](https://github.com/orgs/fstuerzl)||
 |Jitze VAN DER MEULEN|KNMI / MINT editorial board|[@meulenvd](https://github.com/orgs/meulenvd)|X|
 |Jeff KEY|GCW||X|
-|Ran ZHANG|WMO Secretariat / Cryosphere|---||
+|Ran ZHANG|WMO Secretariat / Cryosphere|---|X|
 |Kruno PREMEC|WMO Secretariat / ET-EOSDE|---||
 |Belen Martin MIGUEZ|WMO / GCOS|||
 |Champika GALLAGE|WMO / Ocean|||
