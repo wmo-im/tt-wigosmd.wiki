@@ -17,7 +17,7 @@
 
 ## Notes
 - Joerg opened the meeting with a warm welcome and welcomed Rosie from the WMO Secretariat
-- Anna provided a status update on the fast-track proposals
+- Anna provided a status update on the fast-track proposals with FT2025-1 going to NFPs for the next two months and FT2025-2 to be ready by June. 
 - Jeff provided an overview of the sea ice proposals
 - Updates
   - Thinesh said he will aggregate new requirements from OSCAR/Surface and bring to this team for FT2025-2; Joerg asked Thinesh to follow up with updates that haven't been introduced in the O/S yet;
