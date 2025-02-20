@@ -13,9 +13,6 @@
    - GAW/ET-ACDM (Jörg)
    - OGC OMS SWG (Jörg)
    - Other
-- Review other issues as time permits: 
-  - [Clarify the meaning of Territory](https://github.com/wmo-im/wmds/issues/557)
-  - [2-02 Program/network affiliation: path updates for some existing GOOS programs](https://github.com/wmo-im/wmds/issues/525)
 - AOB: next meeting
 
 ## Notes
