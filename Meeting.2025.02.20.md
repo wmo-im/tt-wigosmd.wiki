@@ -18,6 +18,7 @@
 ## Notes
 - Joerg opened the meeting with a warm welcome and welcomed Rosie from the WMO Secretariat
 - Anna provided a status update on the fast-track proposals
+- Jeff provided an overview of the sea ice proposals
 
 ## Next meeting
 - 20 March 2025 12-13h30 UTC
