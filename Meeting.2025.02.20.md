@@ -52,7 +52,7 @@
 ### Guests/contributors
 |Name | Country/Affiliation | GitHub handle | Attendance |
 |---|---|---|---|
-|Regina Rasmin|ET-EOSDE coordinator||X|
+|Regina Rasmin|ET-EOSDE coordinator| [@reginayasmin](https://github.com/orgs/reginayasmin)|X|
 |Mathieu BELBEOCH|OceanOPS / WMO||X|
 |Dave BERRY|WMO Secretariat/climate/information management/NetCDF|||
 |Johanna KORHONEN|WMO Secretariat / Hydrology|||
