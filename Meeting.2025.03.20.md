@@ -7,6 +7,7 @@
 - Secretariat updates (Anna) (5') -
 - Updates from other teams as relevant (15' max)
    - ET-WTR/TT-WOT (Thinesh)
+   - ET-EOSDE (Regina)
    - GAW/ET-ACDM (Jörg)
    - OGC OMS SWG (Jörg)
    - Other- Review the status of issues [in progress](https://github.com/orgs/wmo-im/projects/55/views/3): 
