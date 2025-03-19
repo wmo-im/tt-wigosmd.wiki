@@ -10,14 +10,16 @@
    - ET-EOSDE (Regina)
    - GAW/ET-ACDM (Jörg)
    - OGC OMS SWG (Jörg)
-   - Other- Review the status of issues [in progress](https://github.com/orgs/wmo-im/projects/55/views/3): 
-- Review and assign [new issues](https://github.com/orgs/wmo-im/projects/55/views/2?filterQuery=status%3ASubmitted)
+- New issues
+  - [1-01-01 Remove duplicate temperature variable and improve name and description #583](https://github.com/wmo-im/wmds/issues/583)
+  - [Add GAW variable TAG in the table: tables_en/1-01-01.csv #582](https://github.com/wmo-im/wmds/issues/582)
+- Review the status of issues [in progress](https://github.com/orgs/wmo-im/projects/55/views/3)
 - AOB: next meeting
 
 ## Notes
 
 ## Next meeting
-- 20 March 2025 12-13h30 UTC
+- 17 April 2025 12-13h30 UTC
 
 ## Invitees and attendance
 
