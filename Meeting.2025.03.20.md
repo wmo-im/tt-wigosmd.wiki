@@ -30,16 +30,16 @@
 ### Team
 |Name | Country/Affiliation | GitHub handle | Attendance |
 |---|---|---|---|
-|Jörg KLAUSEN (Chair)|Switzerland|[@joergklausen](https://github.com/joergklausen)|| 
+|Jörg KLAUSEN (Chair)|Switzerland|[@joergklausen](https://github.com/joergklausen)|X| 
 |Lance BRAASCH|USA|[@lancebraasch](https://github.com/lancebraasch)||
-|Gao CHEN|USA|[@gaochen-larc](https://github.com/gaochen-larc)||
+|Gao CHEN|USA|[@gaochen-larc](https://github.com/gaochen-larc)|X|
 |Shuli HAN|China|[@hansl2022](https://github.com/hansl2022)||
 |Anne KAMAU|Kenya|[@kamauanne-cpu](https://github.com/kamauanne-cpu)||
 |Paolo LEONI|Italy|[@PaoloLeoniIT](https://github.com/PaoloLeoniIT)||
 |Sivashni NAICKER|South Africa|[@TBA](https://github.com/TBA)||
 |---|---|---|---|
 |Magali KRIEGER|OceanOPS/WMO|[@MKrieger29](https://github.com/orgs/MKrieger29)||
-|Anna MILAN|WMO Secretariat|[@amilan17](https://github.com/orgs/amilan17)||
+|Anna MILAN|WMO Secretariat|[@amilan17](https://github.com/orgs/amilan17)|X|
 
 ### Guests/contributors
 |Name | Country/Affiliation | GitHub handle | Attendance |
@@ -51,12 +51,13 @@
 |Samantha LINNERTS|South Africa / ET-WTR|||
 |Luis NUNES|WMO Secretariat / ET-WTR|||
 |Washington OTIENO|WMO Secretariat / Hydrology|||
-|Thinesh SORNALINGAM|Canada / ET-WTR|||
-|Franziska Stürzl|MeteoSwiss / Oscar Surface|[@fstuerzl](https://github.com/orgs/fstuerzl)||
-|Jitze VAN DER MEULEN|KNMI / MINT editorial board|[@meulenvd](https://github.com/orgs/meulenvd)||
-|Jeff KEY|GCW|||
-|Ran ZHANG|WMO Secretariat / Cryosphere|---||
+|Thinesh SORNALINGAM|Canada / ET-WTR||X|
+|Franziska Stürzl|MeteoSwiss / Oscar Surface|[@fstuerzl](https://github.com/orgs/fstuerzl)|X|
+|Jitze VAN DER MEULEN|KNMI / MINT editorial board|[@meulenvd](https://github.com/orgs/meulenvd)|x|
+|Jeff KEY|GCW||X|
+|Ran ZHANG|WMO Secretariat / Cryosphere|---|X|
 |Kruno PREMEC|WMO Secretariat / ET-EOSDE|---||
 |Belen Martin MIGUEZ|WMO / GCOS|||
-|Champika GALLAGE|WMO / Ocean|||
-|Rosie BISSET|WMO / Cryosphere|||
+|Champika GALLAGE|WMO / Ocean||X|
+|Rosie BISSET|WMO / Cryosphere||X|
+|Sergio MORENO|WMO / GAW||X|
