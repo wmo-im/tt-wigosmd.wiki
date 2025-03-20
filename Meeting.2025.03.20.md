@@ -21,6 +21,9 @@
 - AOB: next meeting
 
 ## Notes
+- Joerg opened the meeting
+- Anna explained that the issue templates have been updated to capture information about operational plans
+- updates from related activities - Thinesh: ET-WTR met for two days this week, presentation from TT-WOT; Joerg: 
 
 ## Next meeting
 - 17 April 2025 12-13h30 UTC
@@ -34,7 +37,7 @@
 |Lance BRAASCH|USA|[@lancebraasch](https://github.com/lancebraasch)||
 |Gao CHEN|USA|[@gaochen-larc](https://github.com/gaochen-larc)|X|
 |Shuli HAN|China|[@hansl2022](https://github.com/hansl2022)||
-|Anne KAMAU|Kenya|[@kamauanne-cpu](https://github.com/kamauanne-cpu)||
+|Anne KAMAU|Kenya|[@kamauanne-cpu](https://github.com/kamauanne-cpu)|X|
 |Paolo LEONI|Italy|[@PaoloLeoniIT](https://github.com/PaoloLeoniIT)||
 |Sivashni NAICKER|South Africa|[@TBA](https://github.com/TBA)||
 |---|---|---|---|
