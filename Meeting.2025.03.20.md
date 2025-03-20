@@ -23,7 +23,8 @@
 ## Notes
 - Joerg opened the meeting
 - Anna explained that the issue templates have been updated to capture information about operational plans
-- updates from related activities - Thinesh: ET-WTR met for two days this week, presentation from TT-WOT; Joerg: 
+- updates from related activities - Thinesh: ET-WTR met for two days this week and showed presentation from TT-WOT; Joerg: showed presentation from ET-Metadata earlier this week
+- Franziska presented new proposals (see notes in issues)
 
 ## Next meeting
 - 17 April 2025 12-13h30 UTC
