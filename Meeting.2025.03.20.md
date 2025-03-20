@@ -8,7 +8,7 @@
 - Updates from other teams as relevant (15' max)
    - ET-WTR/TT-WOT (Thinesh)
    - ET-EOSDE (Regina)
-   - OceanOps (Magali)
+   - ~OceanOps (Magali)~
    - GAW/ET-ACDM (Jörg)
    - OGC OMS SWG (Jörg)
 - New issues
