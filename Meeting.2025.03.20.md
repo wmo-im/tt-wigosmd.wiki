@@ -28,6 +28,7 @@
 - Sergio presented the request for GAW variables
 - the team discussed the following proposals
   - https://github.com/wmo-im/wmds/issues/561 (ocean wind stress)
+  - add unit pT2 Hz-1 for Schumann Resonances (Measurement unit Table 1-02) #554
 
 ## Next meeting
 - 17 April 2025 12-13h30 UTC
