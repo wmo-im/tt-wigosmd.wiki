@@ -12,10 +12,10 @@
    - GAW/ET-ACDM (Jörg)
    - OGC OMS SWG (Jörg)
 - New issues
-  - [1-01-05 Improve variable names for lake and river ice thickness #584](https://github.com/wmo-im/wmds/issues/584)
-  - [1-01-01 Remove duplicate temperature variable and improve name and description #583](https://github.com/wmo-im/wmds/issues/583)
-  - [Add GAW variable TAG in the table: tables_en/1-01-01.csv #582](https://github.com/wmo-im/wmds/issues/582)
-  - [2-02 Amend name of GAWnonAffiliated program #585](https://github.com/wmo-im/wmds/issues/585)
+  - [1-01-05 Improve variable names for lake and river ice thickness #584](https://github.com/wmo-im/wmds/issues/584) - Franziska
+  - [1-01-01 Remove duplicate temperature variable and improve name and description #583](https://github.com/wmo-im/wmds/issues/583) - Franziska
+  - [2-02 Amend name of GAWnonAffiliated program #585](https://github.com/wmo-im/wmds/issues/585) - Franziska
+  - [Add GAW variable TAG in the table: tables_en/1-01-01.csv #582](https://github.com/wmo-im/wmds/issues/582) - Sergio
 
 - Review the status of issues [in progress](https://github.com/orgs/wmo-im/projects/55/views/3)
 - AOB: next meeting
