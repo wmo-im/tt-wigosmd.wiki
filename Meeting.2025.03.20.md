@@ -25,6 +25,9 @@
 - Anna explained that the issue templates have been updated to capture information about operational plans
 - updates from related activities - Thinesh: ET-WTR met for two days this week and showed presentation from TT-WOT; Joerg: showed presentation from ET-Metadata earlier this week
 - Franziska presented new proposals (see notes in issues)
+- Sergio presented the request for GAW variables
+- the team discussed the following proposals
+  - https://github.com/wmo-im/wmds/issues/561 (ocean wind stress)
 
 ## Next meeting
 - 17 April 2025 12-13h30 UTC
