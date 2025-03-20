@@ -26,7 +26,7 @@
 - updates from related activities - Thinesh: ET-WTR met for two days this week and showed presentation from TT-WOT; Joerg: showed presentation from ET-Metadata earlier this week
 - Franziska presented new proposals (see notes in issues)
 - Sergio presented the request for GAW variables
-- the team discussed the following proposals
+- the team discussed the following proposals that are in progress (see notes in issues)
   - https://github.com/wmo-im/wmds/issues/561 (ocean wind stress)
   - add unit pT2 Hz-1 for Schumann Resonances (Measurement unit Table 1-02) #554
 
