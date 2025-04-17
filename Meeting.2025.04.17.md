@@ -17,6 +17,13 @@
 - AOB: next meeting
 
 ## Notes
+- Joerg opened the meeting with a welcome
+- Anna said that FT2025-1 will wrap up next week and we are aiming to have proposals ready by June for FT2025-2
+- updates from teams
+  - Regina noted that ET-EOSDE is looking at the temperature (?) issue
+  - Joerg has nothing to report on ET-ACDM or OGC SWG
+- Joerg showed the progress with I-Adopt: a GitHub page was created for building variables; he noted that most of the WIGOS codes are objects of interest in the i-adopt framework; 
+
 ## Next meeting
 - 15 May 2025 12-13h30 UTC
 
@@ -25,7 +32,7 @@
 ### Team
 |Name | Country/Affiliation | GitHub handle | Attendance |
 |---|---|---|---|
-|Jörg KLAUSEN (Chair)|Switzerland|[@joergklausen](https://github.com/joergklausen)|| 
+|Jörg KLAUSEN (Chair)|Switzerland|[@joergklausen](https://github.com/joergklausen)|X| 
 |Lance BRAASCH|USA|[@lancebraasch](https://github.com/lancebraasch)||
 |Gao CHEN|USA|[@gaochen-larc](https://github.com/gaochen-larc)|X|
 |Shuli HAN|China|[@hansl2022](https://github.com/hansl2022)|X|
@@ -50,7 +57,7 @@
 |Franziska Stürzl|MeteoSwiss / Oscar Surface|[@fstuerzl](https://github.com/orgs/fstuerzl)|X|
 |Jitze VAN DER MEULEN|KNMI / MINT editorial board|[@meulenvd](https://github.com/orgs/meulenvd)||
 |Jeff KEY|GCW||X|
-|Ran ZHANG|WMO Secretariat / Cryosphere|---||
+|Ran ZHANG|WMO Secretariat / Cryosphere|---|X|
 |Kruno PREMEC|WMO Secretariat / ET-EOSDE|---||
 |Belen Martin MIGUEZ|WMO / GCOS|||
 |Champika GALLAGE|WMO / Ocean|||
