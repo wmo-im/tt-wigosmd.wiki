@@ -8,7 +8,7 @@
 - Updates from other teams as relevant (15' max)
    - ET-WTR/TT-WOT (Thinesh)
    - ET-EOSDE (Regina)
-   - ~OceanOps (Magali)~
+   - OceanOps (Magali)
    - GAW/ET-ACDM (Jörg)
    - OGC OMS SWG (Jörg)
 - Review the status of issues [in progress](https://github.com/orgs/wmo-im/projects/55/views/3)
@@ -16,7 +16,7 @@
 
 ## Notes
 ## Next meeting
-- 17 April 2025 12-13h30 UTC
+- 15 May 2025 12-13h30 UTC
 
 ## Invitees and attendance
 
