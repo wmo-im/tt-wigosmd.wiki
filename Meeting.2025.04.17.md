@@ -23,9 +23,10 @@
   - Regina noted that ET-EOSDE is looking at the temperature (?) issue
   - Joerg has nothing to report on ET-ACDM or OGC SWG
 - Joerg showed the progress with I-Adopt: a GitHub page/utility was created for building variables; he noted that most of the WIGOS codes are objects of interest in the i-adopt framework; the purpose is to explore and determine if we are missing properties or other details; all are invited to play around with the utility. The properties does not currently exist in the WIGOS codes; Gao is working on updating the properties file; 
-- Jeff Key presented Sea-ice stage of development proposal
+- Jeff Key presented [Add new sea ice variable: Sea-ice stage of development](https://github.com/wmo-im/wmds/issues/586) proposal
 - The team reviewed the following issues that are in progress: 
   - [New variable - Silicate](https://github.com/wmo-im/wmds/issues/562)
+  - [New variable - Nitrous oxide](https://github.com/wmo-im/wmds/issues/560)
   - [Modify name - (ocean surface) wind stress](https://github.com/wmo-im/wmds/issues/561)
   - [Change Sea-ice motion (code 403) definition and units](https://github.com/wmo-im/wmds/issues/578)
 
