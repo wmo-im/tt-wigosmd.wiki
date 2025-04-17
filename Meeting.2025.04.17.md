@@ -27,32 +27,32 @@
 |---|---|---|---|
 |Jörg KLAUSEN (Chair)|Switzerland|[@joergklausen](https://github.com/joergklausen)|| 
 |Lance BRAASCH|USA|[@lancebraasch](https://github.com/lancebraasch)||
-|Gao CHEN|USA|[@gaochen-larc](https://github.com/gaochen-larc)||
-|Shuli HAN|China|[@hansl2022](https://github.com/hansl2022)||
+|Gao CHEN|USA|[@gaochen-larc](https://github.com/gaochen-larc)|X|
+|Shuli HAN|China|[@hansl2022](https://github.com/hansl2022)|X|
 |Anne KAMAU|Kenya|[@kamauanne-cpu](https://github.com/kamauanne-cpu)||
 |Paolo LEONI|Italy|[@PaoloLeoniIT](https://github.com/PaoloLeoniIT)||
 |Sivashni NAICKER|South Africa|[@TBA](https://github.com/TBA)||
 |---|---|---|---|
 |Magali KRIEGER|OceanOPS/WMO|[@MKrieger29](https://github.com/orgs/MKrieger29)||
-|Anna MILAN|WMO Secretariat|[@amilan17](https://github.com/orgs/amilan17)||
+|Anna MILAN|WMO Secretariat|[@amilan17](https://github.com/orgs/amilan17)|X|
 
 ### Guests/contributors
 |Name | Country/Affiliation | GitHub handle | Attendance |
 |---|---|---|---|
-|Regina Yasmin|ET-EOSDE coordinator| [@reginayasmin](https://github.com/orgs/reginayasmin)||
+|Regina Yasmin|ET-EOSDE coordinator| [@reginayasmin](https://github.com/orgs/reginayasmin)|X|
 |Mathieu BELBEOCH|OceanOPS / WMO|||
 |Dave BERRY|WMO Secretariat/climate/information management/NetCDF|||
 |Johanna KORHONEN|WMO Secretariat / Hydrology|||
 |Samantha LINNERTS|South Africa / ET-WTR|||
 |Luis NUNES|WMO Secretariat / ET-WTR|||
-|Washington OTIENO|WMO Secretariat / Hydrology|||
+|Washington OTIENO|WMO Secretariat / Hydrology||X|
 |Thinesh SORNALINGAM|Canada / ET-WTR|||
-|Franziska Stürzl|MeteoSwiss / Oscar Surface|[@fstuerzl](https://github.com/orgs/fstuerzl)||
+|Franziska Stürzl|MeteoSwiss / Oscar Surface|[@fstuerzl](https://github.com/orgs/fstuerzl)|X|
 |Jitze VAN DER MEULEN|KNMI / MINT editorial board|[@meulenvd](https://github.com/orgs/meulenvd)||
 |Jeff KEY|GCW||X|
 |Ran ZHANG|WMO Secretariat / Cryosphere|---||
 |Kruno PREMEC|WMO Secretariat / ET-EOSDE|---||
 |Belen Martin MIGUEZ|WMO / GCOS|||
 |Champika GALLAGE|WMO / Ocean|||
-|Rosie BISSET|WMO / Cryosphere|||
+|Rosie BISSET|WMO / Cryosphere||X|
 |Sergio MORENO|WMO / GAW|||
