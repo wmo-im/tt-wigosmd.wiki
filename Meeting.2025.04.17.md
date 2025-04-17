@@ -60,6 +60,6 @@
 |Ran ZHANG|WMO Secretariat / Cryosphere|---|X|
 |Kruno PREMEC|WMO Secretariat / ET-EOSDE|---||
 |Belen Martin MIGUEZ|WMO / GCOS|||
-|Champika GALLAGE|WMO / Ocean|||
+|Champika GALLAGE|WMO / Ocean|@champikagallage|X|
 |Rosie BISSET|WMO / Cryosphere||X|
-|Sergio MORENO|WMO / GAW|||
+|Sergio MORENO|WMO / GAW|@sergimorenovalero||
