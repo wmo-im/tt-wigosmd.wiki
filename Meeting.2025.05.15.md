@@ -12,7 +12,9 @@
    - GAW/ET-ACDM (Jörg)
    - OGC OMS SWG (Jörg)
 - I-Adopt (Jörg) - https://wmo-im.github.io/wmds/
-- New proposal: [Add new sea ice variable: Sea-ice stage of development](https://github.com/wmo-im/wmds/issues/586) #586
+- New proposals:
+  - [Add new sea ice variable: Sea-ice stage of melt](https://github.com/wmo-im/wmds/issues/593)
+  - [Add new sea-ice variable: Melt pond fraction](https://github.com/wmo-im/wmds/issues/592)
 - Review the status of issues [in progress](https://github.com/orgs/wmo-im/projects/55/views/3)
 - AOB: next meeting
 
