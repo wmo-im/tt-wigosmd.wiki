@@ -22,7 +22,7 @@
 
 
 ## Next meeting
-- 15 June 2025 12-13h30 UTC
+- 12 June 2025 12-13h30 UTC
 
 ## Invitees and attendance
 
