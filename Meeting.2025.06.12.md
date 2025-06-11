@@ -13,7 +13,7 @@
   - OceanOps (Magali)
   - ~GAW/ET-ACDM (Jörg)~
   - ~OGC OMS SWG (Jörg)~
-- I-Adopt (Jörg) - https://wmo-im.github.io/wmds/
+- ~I-Adopt (Jörg) - https://wmo-im.github.io/wmds/~
 - Review the status of issues [in validation](https://github.com/orgs/wmo-im/projects/55/views/3)
 - Review the status of issues [in progress](https://github.com/orgs/wmo-im/projects/55/views/3)
 - New proposals - as time permits
