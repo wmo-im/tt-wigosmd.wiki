@@ -11,8 +11,8 @@
   - ET-WTR/TT-WOT (Thinesh) 
   - ET-EOSDE (Regina)
   - OceanOps (Magali)
-  - GAW/ET-ACDM (Jörg)
-  - OGC OMS SWG (Jörg)
+  - ~GAW/ET-ACDM (Jörg)~
+  - ~OGC OMS SWG (Jörg)~
 - I-Adopt (Jörg) - https://wmo-im.github.io/wmds/
 - New proposals:
   - https://github.com/orgs/wmo-im/projects/55/views/1?filterQuery=status%3ASubmitted (Jeff Key)
