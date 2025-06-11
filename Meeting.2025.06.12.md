@@ -22,9 +22,10 @@
 
 ## Notes
 
-## Next meeting
+## Next meetings
 
-TBD
+* 1 July
+* 21 August
 
 ## Invitees and attendance
 
