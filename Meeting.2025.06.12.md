@@ -15,6 +15,7 @@
   - OGC OMS SWG (Jörg)
 - I-Adopt (Jörg) - https://wmo-im.github.io/wmds/
 - New proposals:
+  - https://github.com/orgs/wmo-im/projects/55/views/1?filterQuery=status%3ASubmitted (Jeff Key)
 - Review the status of issues [in progress](https://github.com/orgs/wmo-im/projects/55/views/3)
 - AOB: next meeting
 
