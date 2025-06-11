@@ -16,7 +16,7 @@
 - I-Adopt (Jörg) - https://wmo-im.github.io/wmds/
 - Review the status of issues [in validation](https://github.com/orgs/wmo-im/projects/55/views/3)
 - Review the status of issues [in progress](https://github.com/orgs/wmo-im/projects/55/views/3)
-- New proposals - as time permits:
+- New proposals - as time permits
   - https://github.com/orgs/wmo-im/projects/55/views/1?filterQuery=status%3ASubmitted (Jeff Key)
 - AOB: next meeting
 
