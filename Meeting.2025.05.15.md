@@ -1,5 +1,3 @@
-# title
-
 ## Date/Time
 
 - Thursday 15 May 2025 12h - 13h30 UTC
