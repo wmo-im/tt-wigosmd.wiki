@@ -5,7 +5,7 @@
 
 ## Agenda
 
-- Open (Gao) (5')
+- Open (Joerg) (5')
 - Secretariat updates (Anna) (5') -
 - Updates from other teams as relevant (15' max)
   - ET-WTR/TT-WOT (Thinesh) 
