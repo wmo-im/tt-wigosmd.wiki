@@ -19,17 +19,24 @@
 
 ## Notes
 (Joerg) 
-- opened the team with a welcome. He talked about a viable option for a viable minimum solution at EUMETNET for the replacement of OSCAR/Surface; looking at a JSON representation with OGC standards - no official mandate to do this yet 
-- Not much progress on I-Adopt
+- opened the team with a welcome. He talked about a viable option for a viable minimum solution at EUMETNET for replacing OSCAR/Surface and also looked at a JSON representation with OGC standards - there is no official mandate to do this yet. 
+- Not much progress on I-Adopt. All are invited to test the UI and help develop the variables.  
 
 (Regina) 
 Provided updates on the activities of the TT-WISMD to ET-EOSDE.
 
 (Kruno)
-All EOSDE members are encouraged to submit proposals to WIGOSMD, and mentioned that the entry workflow for collaboration with EOSDE will need revisions. - to discuss at the next WIGOSMD meeting AND  it should be finalized before the EOSDE meeting in December. 
+All EOSDE members are encouraged to submit proposals to WIGOSMD, and mentioned that the entry workflow for collaboration with EOSDE will need revisions. - This will be discussed at the next WIGOSMD meeting and should be finalized before the EOSDE meeting in December. 
 
 (Ocean/Ops-KRAMP) 
-A buoy program in Australia is trying to make data and metadata available for WIS2, but metadata is missing in OSCAR/Surface. 1) Magali will open an issue for the new program 2) we can add it for approval in FT2026-1 and add to the WIGOS Codes Registry with experimental status 3) O/S can add before approval if requested. 
+ - A buoy program in Australia is trying to make data and metadata available for WIS2, but metadata is missing in OSCAR/Surface. 1) Magali will open an issue for the new program. 2) We can add it for approval in FT2026-1 and add to the WIGOS Codes Registry with experimental status. 3) O/S can add before approval if requested. 
+- GOOS restructuring, so hierarchy will need to change (Joerg), let us know and we can update as requested
+- There is a subset of stations that are not getting into O/S; 1) Martin to open a ticket in O/S. 
+
+(Joerg) Not too much to report on GAW and OGC
+
+The team reviewed the following issues on the project board: 
+#550
 
 
 ## Next meeting
