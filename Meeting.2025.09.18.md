@@ -35,7 +35,7 @@ All EOSDE members are encouraged to submit proposals to WIGOSMD, and mentioned t
 
 (Joerg) Not too much to report on GAW and OGC
 
-The team reviewed the following issues on the project board: 
+The team reviewed the following issues on the project board (see notes in issue comments): 
 - https://github.com/wmo-im/wmds/issues/550
 - https://github.com/wmo-im/wmds/issues/549
 - https://github.com/wmo-im/wmds/issues/553
