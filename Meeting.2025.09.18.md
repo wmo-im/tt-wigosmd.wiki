@@ -40,7 +40,7 @@ The team reviewed the following issues on the project board (see notes in issue 
 - https://github.com/wmo-im/wmds/issues/549
 - https://github.com/wmo-im/wmds/issues/553
 
-The I-Adopt code is providing errant codes in the dropdown lists. It would be helpful if team members could help determine the source of this error in the Python code. 
+The I-Adopt code on the github at https://wmo-im.github.io/wmds/ is providing errant values in the dropdown lists. It would be helpful if team members could help determine the source of this error in the Python code. 
 
 ## Next meeting
 
