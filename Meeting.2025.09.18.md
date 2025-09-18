@@ -19,9 +19,11 @@
 
 ## Notes
 
-## Next meetings
+## Next meeting
 
-September 16 2025
+October 16 2025
+November 20 2025
+Reschedule December 18 2025? 
 
 ## Invitees and attendance
 
