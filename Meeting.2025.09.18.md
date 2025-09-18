@@ -1,6 +1,6 @@
 ## Date/Time
 
-- Tuesday 18 September 2025 13h - 14h UTC
+- Thursday 18 September 2025 13h - 14h UTC
 - online
 
 ## Agenda (draft)
