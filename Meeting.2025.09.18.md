@@ -18,14 +18,25 @@
 - AOB: next meeting
 
 ## Notes
-- Joerg opened the team with a welcome to all.
-- 
+(Joerg) 
+- opened the team with a welcome. He talked about a viable option for a viable minimum solution at EUMETNET for the replacement of OSCAR/Surface; looking at a JSON representation with OGC standards - no official mandate to do this yet 
+- Not much progress on I-Adopt
+
+(Regina) 
+Provided updates on the activities of the TT-WISMD to ET-EOSDE.
+
+(Kruno)
+All EOSDE members are encouraged to submit proposals to WIGOSMD, and mentioned that the entry workflow for collaboration with EOSDE will need revisions. - to discuss at the next WIGOSMD meeting AND  it should be finalized before the EOSDE meeting in December. 
+
+(Ocean/Ops-KRAMP) 
+A buoy program in Australia is trying to make data and metadata available for WIS2, but metadata is missing in OSCAR/Surface. 1) Magali will open an issue for the new program 2) we can add it for approval in FT2026-1 and add to the WIGOS Codes Registry with experimental status 3) O/S can add before approval if requested. 
+
 
 ## Next meeting
 
-* October 16 2025
-* November 20 2025
-* Reschedule December 18 2025? 
+* October 16, 2025
+* November 20, 2025
+* Reschedule December 18, 2025? 
 
 ## Invitees and attendance
 
@@ -38,7 +49,7 @@
 |Gao CHEN|USA|[@gaochen-larc](https://github.com/gaochen-larc)|X|
 |Shuli HAN|China|[@hansl2022](https://github.com/hansl2022)|X|
 |Anne KAMAU|Kenya|[@kamauanne-cpu](https://github.com/kamauanne-cpu)|X|
-|Paolo LEONI|Italy|[@PaoloLeoniIT](https://github.com/PaoloLeoniIT)||
+|Paolo LEONI|Italy|[@PaoloLeoniIT](https://github.com/PaoloLeoniIT)|X|
 |Sivashni NAICKER|South Africa|[@TBA](https://github.com/TBA)||
 |---|---|---|---|
 |Magali KRIEGER|OceanOPS/WMO|[@MKrieger29](https://github.com/orgs/MKrieger29)|X|
@@ -49,7 +60,7 @@
 
 |Name | Country/Affiliation | GitHub handle | Attendance |
 |---|---|---|---|
-|Regina Yasmin|ET-EOSDE coordinator| [@reginayasmin](https://github.com/orgs/reginayasmin)||
+|Regina Yasmin|ET-EOSDE coordinator| [@reginayasmin](https://github.com/orgs/reginayasmin)|X|
 |Mathieu BELBEOCH|OceanOPS / WMO|||
 |Dave BERRY|WMO Secretariat/climate/information management/NetCDF|||
 |Johanna KORHONEN|WMO Secretariat / Hydrology||X|
