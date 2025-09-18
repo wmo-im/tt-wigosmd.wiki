@@ -3,7 +3,7 @@
 - Tuesday 18 September 2025 13h - 14h UTC
 - online
 
-## Agenda
+## Agenda (draft)
 
 - Open (Joerg) (5')
 - Secretariat updates (Anna) (5') -
