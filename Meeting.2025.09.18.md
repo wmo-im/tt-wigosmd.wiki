@@ -18,6 +18,8 @@
 - AOB: next meeting
 
 ## Notes
+- Joerg opened the team with a welcome to all.
+- 
 
 ## Next meeting
 
@@ -58,7 +60,7 @@
 |Franziska Stürzl|MeteoSwiss / Oscar Surface|[@fstuerzl](https://github.com/orgs/fstuerzl)|X|
 |Jitze VAN DER MEULEN|KNMI / MINT editorial board|[@meulenvd](https://github.com/orgs/meulenvd)|X|
 |Jeff KEY|GCW| [@jeffrkey](https://github.com/orgs/jeffrkey)||
-|Ran ZHANG|WMO Secretariat / Cryosphere|---||
+|Ran ZHANG|WMO Secretariat / Cryosphere|---|X|
 |Kruno PREMEC|WMO Secretariat / ET-EOSDE|---||
 |Belen Martin MIGUEZ|WMO / GCOS|||
 |Champika GALLAGE|WMO / Ocean|@champikagallage||
