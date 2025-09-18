@@ -1,6 +1,6 @@
 ## Date/Time
 
-- Tuesday 18 September 2025 12h - 13h30 UTC
+- Tuesday 18 September 2025 13h - 14h UTC
 - online
 
 ## Agenda
@@ -14,7 +14,7 @@
   - GAW/ET-ACDM (Jörg)
   - OGC OMS SWG (Jörg)
 - I-Adopt (Jörg) - https://wmo-im.github.io/wmds/
-- Review the status of issues [in progress](https://github.com/orgs/wmo-im/projects/55)
+- Review the status of issues on the [project board](https://github.com/orgs/wmo-im/projects/55)
 - AOB: next meeting
 
 ## Notes
