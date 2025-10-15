@@ -14,6 +14,7 @@
   - GAW/ET-ACDM (Jörg)
   - OGC OMS SWG (Jörg)
 - I-Adopt (Jörg) - https://wmo-im.github.io/wmds/
+- EOSDE/WIGOSMD workflow
 - Review the status of issues on the [project board](https://github.com/orgs/wmo-im/projects/55)
 - AOB: next meeting
 
