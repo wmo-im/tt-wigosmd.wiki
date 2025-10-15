@@ -45,10 +45,10 @@
 
 |Name | Country/Affiliation | GitHub handle | Attendance |
 |---|---|---|---|
-|Regina Yasmin|ET-EOSDE coordinator| [@reginayasmin](https://github.com/orgs/reginayasmin)|X|
+|Regina Yasmin|ET-EOSDE coordinator| [@reginayasmin](https://github.com/orgs/reginayasmin)||
 |Mathieu BELBEOCH|OceanOPS / WMO|||
 |Dave BERRY|WMO Secretariat/climate/information management/NetCDF|||
-|Johanna KORHONEN|WMO Secretariat / Hydrology||X|
+|Johanna KORHONEN|WMO Secretariat / Hydrology|||
 |Samantha LINNERTS|South Africa / ET-WTR|||
 |Luis NUNES|WMO Secretariat / ET-WTR|||
 |Washington OTIENO|WMO Secretariat / Hydrology|||
