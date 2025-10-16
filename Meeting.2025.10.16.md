@@ -19,6 +19,17 @@
 - AOB: next meeting
 
 ## Notes
+- Joerg opened the meeting with a welcome to all
+- Anna noted that the NFP review period ended 15 October with some feedback on the air temperature definition
+- Regina provided suggestions for the definition of air temperature and will write it down in the issue comments
+- Anna presented the revised ET-EOSDE/WIGOSMD (see image below minutes)
+- The team reviewed the following issues
+  - https://github.com/wmo-im/wmds/issues/583 (air temperature)
+  - https://github.com/wmo-im/wmds/issues/550 (water vapour parent issue)
+  - https://github.com/wmo-im/wmds/issues/559 (data policy)
+  - https://github.com/wmo-im/wmds/issues/594 (water vapour profile)
+  - 
+
 
 ## Next meeting
 * November 20, 2025
@@ -38,15 +49,15 @@
 |Paolo LEONI|Italy|[@PaoloLeoniIT](https://github.com/PaoloLeoniIT)||
 |Sivashni NAICKER|South Africa|[@TBA](https://github.com/TBA)||
 |---|---|---|---|
-|Magali KRIEGER|OceanOPS/WMO|[@MKrieger29](https://github.com/orgs/MKrieger29)||
-|Anna MILAN|WMO Secretariat|[@amilan17](https://github.com/orgs/amilan17)||
+|Magali KRIEGER|OceanOPS/WMO|[@MKrieger29](https://github.com/orgs/MKrieger29)|X|
+|Anna MILAN|WMO Secretariat|[@amilan17](https://github.com/orgs/amilan17)|X|
 |Martin KRAMP|OceanOPS/WMO|||
 
 ### Guests/contributors
 
 |Name | Country/Affiliation | GitHub handle | Attendance |
 |---|---|---|---|
-|Regina Yasmin|ET-EOSDE coordinator| [@reginayasmin](https://github.com/orgs/reginayasmin)||
+|Regina Yasmin|ET-EOSDE coordinator| [@reginayasmin](https://github.com/orgs/reginayasmin)|X|
 |Mathieu BELBEOCH|OceanOPS / WMO|||
 |Dave BERRY|WMO Secretariat/climate/information management/NetCDF|||
 |Johanna KORHONEN|WMO Secretariat / Hydrology|||
@@ -54,11 +65,14 @@
 |Luis NUNES|WMO Secretariat / ET-WTR|||
 |Washington OTIENO|WMO Secretariat / Hydrology|||
 |Thinesh SORNALINGAM|Canada / ET-WTR|||
-|Franziska Stürzl|MeteoSwiss / Oscar Surface|[@fstuerzl](https://github.com/orgs/fstuerzl)||
+|Franziska Stürzl|MeteoSwiss / Oscar Surface|[@fstuerzl](https://github.com/orgs/fstuerzl)|X|
 |Jitze VAN DER MEULEN|KNMI / MINT editorial board|[@meulenvd](https://github.com/orgs/meulenvd)||
 |Jeff KEY|GCW| [@jeffrkey](https://github.com/orgs/jeffrkey)||
 |Ran ZHANG|WMO Secretariat / Cryosphere|---||
 |Kruno PREMEC|WMO Secretariat / ET-EOSDE|---||
 |Belen Martin MIGUEZ|WMO / GCOS|||
-|Champika GALLAGE|WMO / Ocean|@champikagallage||
+|Champika GALLAGE|WMO / Ocean|@champikagallage|X|
 |Sergio MORENO|WMO / GAW|@sergimorenovalero||
+
+---
+![workflow](image.png)
