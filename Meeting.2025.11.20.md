@@ -5,17 +5,37 @@
 
 ## Agenda (draft)
 
-- Open (Joerg) (5')
+- Open (Joerg) (10')
+  - WMDR v2 and Tom's email 
 - Secretariat updates (Anna) (5') -
 - Updates from other teams as relevant (15' max)
   - ET-WTR/TT-WOT (Thinesh) 
   - ET-EOSDE (Regina)
   - OceanOps (Magali)
-  - GAW/ET-ACDM (Jörg)
-  - OGC OMS SWG (Jörg)
-- I-Adopt (Jörg) - https://wmo-im.github.io/wmds/
-- EOSDE/WIGOSMD workflow
 - Review the status of issues on the [project board](https://github.com/orgs/wmo-im/projects/55)
+    - in validation/to approve
+      - https://github.com/wmo-im/wmds/issues/646 add integrated WV definition
+      - https://github.com/wmo-im/wmds/issues/647 add WV pressure definition
+      - https://github.com/wmo-im/wmds/issues/649 retire water vapour (12165)
+      - https://github.com/wmo-im/wmds/issues/641 add dbZ unit
+      - https://github.com/wmo-im/wmds/issues/640 potential vorticity unit
+
+    - in discussion
+      - https://github.com/wmo-im/wmds/issues/650 retire WV profile (256), provide guidance
+      - https://github.com/wmo-im/wmds/issues/645 add water vapour amount fraction
+      - https://github.com/wmo-im/wmds/issues/648 correct mass mixing ratio and add definition
+      - https://github.com/wmo-im/wmds/issues/653 air temperature definition (follow up from https://github.com/wmo-im/wmds/issues/583 (air temperature))
+
+    - waiting for external feedback
+      - https://github.com/wmo-im/wmds/issues/559 (data policy)
+      - https://github.com/wmo-im/wmds/issues/549 accumulated precipitation
+      - https://github.com/wmo-im/wmds/issues/553 cloud drop effective radius
+      - https://github.com/wmo-im/wmds/issues/551 liquid water path
+      - https://github.com/wmo-im/wmds/issues/552 cloud ice water path
+
+    - ready for FT2026-1
+      - https://github.com/wmo-im/wmds/issues/642 add GOOS program  
+
 - AOB: next meeting
 
 ## Notes
