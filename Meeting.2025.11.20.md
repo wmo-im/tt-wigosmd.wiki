@@ -39,9 +39,26 @@
 - AOB: next meeting
 
 ## Notes
+- Joerg welcomed all and explained the status of the OSCAR/Surface renewal project. There is now a mandate to create a version 2 of the WIGOS Metadata Standard as JSON. The plan is to turn it into a specification like WCMP2. Tom will contribute to this work. He sent out an email to the ET metadata standards team members requesting experts to also contribute to help write, review and test the new version. The work has started in the https://github.com/wmo-im/wmdr2 repository. The goal is to have core WMDR2 available by March 2026 for integration in the new OSCAR/Surface. Gao volunteered to work on this and reiterated the complexity of the standard is important to support thorough documentation.
+- Anna explained that there is a slight delay in the release of FT2025-2. The timelines for the release of fast-tracks in 2026 are scheduled for May and November
+- Regina reported that there is an ET-EOSDE meeting next week and will report out on the activities of the TT-WIGOSMD.
+- Magali reported that they can now register stations with the new experimental code and thanked those who helped move it forward. 
+
+- The team approved the following issues (see comments in issues)
+  - https://github.com/wmo-im/wmds/issues/646 add integrated WV definition
+  - https://github.com/wmo-im/wmds/issues/647 add WV pressure definition
+  - https://github.com/wmo-im/wmds/issues/649 retire water vapour (12165)
+  - https://github.com/wmo-im/wmds/issues/641 add dbZ unit
+  - https://github.com/wmo-im/wmds/issues/640 potential vorticity unit
+
+
+- The team discussed the following issues (see comments in issues)
+  - https://github.com/wmo-im/wmds/issues/645 add water vapour amount fraction
+  - https://github.com/wmo-im/wmds/issues/648 correct mass mixing ratio and add definition
+  - https://github.com/wmo-im/wmds/issues/653 air temperature definition (follow up from https://github.com/wmo-im/wmds/issues/583 (air temperature))
 
 ## Next meeting
-* Reschedule December 18, 2025 
+* December 17, 2025 
 
 ## Invitees and attendance
 
@@ -51,35 +68,35 @@
 |---|---|---|---|
 |Jörg KLAUSEN (Chair)|Switzerland|[@joergklausen](https://github.com/joergklausen)|X| 
 |Lance BRAASCH|USA|[@lancebraasch](https://github.com/lancebraasch)||
-|Gao CHEN|USA|[@gaochen-larc](https://github.com/gaochen-larc)||
+|Gao CHEN|USA|[@gaochen-larc](https://github.com/gaochen-larc)|X|
 |Shuli HAN|China|[@hansl2022](https://github.com/hansl2022)||
-|Anne KAMAU|Kenya|[@kamauanne-cpu](https://github.com/kamauanne-cpu)||
+|Anne KAMAU|Kenya|[@kamauanne-cpu](https://github.com/kamauanne-cpu)|X|
 |Paolo LEONI|Italy|[@PaoloLeoniIT](https://github.com/PaoloLeoniIT)||
 |Sivashni NAICKER|South Africa|[@TBA](https://github.com/TBA)||
 |---|---|---|---|
-|Magali KRIEGER|OceanOPS/WMO|[@MKrieger29](https://github.com/orgs/MKrieger29)||
-|Anna MILAN|WMO Secretariat|[@amilan17](https://github.com/orgs/amilan17)||
+|Magali KRIEGER|OceanOPS/WMO|[@MKrieger29](https://github.com/orgs/MKrieger29)|X|
+|Anna MILAN|WMO Secretariat|[@amilan17](https://github.com/orgs/amilan17)|X|
 |Martin KRAMP|OceanOPS/WMO|||
 
 ### Guests/contributors
 
 |Name | Country/Affiliation | GitHub handle | Attendance |
 |---|---|---|---|
-|Regina Yasmin|ET-EOSDE coordinator| [@reginayasmin](https://github.com/orgs/reginayasmin)||
+|Regina Yasmin|ET-EOSDE coordinator| [@reginayasmin](https://github.com/orgs/reginayasmin)|X|
 |Mathieu BELBEOCH|OceanOPS / WMO|||
 |Dave BERRY|WMO Secretariat/climate/information management/NetCDF|||
 |Johanna KORHONEN|WMO Secretariat / Hydrology|||
 |Samantha LINNERTS|South Africa / ET-WTR|||
 |Luis NUNES|WMO Secretariat / ET-WTR|||
-|Washington OTIENO|WMO Secretariat / Hydrology|||
+|Washington OTIENO|WMO Secretariat / Hydrology||X|
 |Thinesh SORNALINGAM|Canada / ET-WTR|||
-|Franziska Stürzl|MeteoSwiss / Oscar Surface|[@fstuerzl](https://github.com/orgs/fstuerzl)||
-|Jitze VAN DER MEULEN|KNMI / MINT editorial board|[@meulenvd](https://github.com/orgs/meulenvd)||
+|Franziska Stürzl|MeteoSwiss / Oscar Surface|[@fstuerzl](https://github.com/orgs/fstuerzl)|X|
+|Jitze VAN DER MEULEN|KNMI / MINT editorial board|[@meulenvd](https://github.com/orgs/meulenvd)|X|
 |Jeff KEY|GCW| [@jeffrkey](https://github.com/orgs/jeffrkey)||
 |Ran ZHANG|WMO Secretariat / Cryosphere|---||
 |Kruno PREMEC|WMO Secretariat / ET-EOSDE|---||
 |Belen Martin MIGUEZ|WMO / GCOS|||
-|Champika GALLAGE|WMO / Ocean|@champikagallage||
+|Champika GALLAGE|WMO / Ocean|@champikagallage|X|
 |Sergio MORENO|WMO / GAW|@sergimorenovalero||
 
 ---
