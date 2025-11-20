@@ -3,7 +3,7 @@
 - Thursday 20 November 2025 12h - 13h30 UTC
 - online
 
-## Agenda (draft)
+## Agenda
 
 - Open (Joerg) (10')
   - WMDR v2 and Tom's email 
