@@ -33,7 +33,7 @@
       - https://github.com/wmo-im/wmds/issues/551 liquid water path
       - https://github.com/wmo-im/wmds/issues/552 cloud ice water path
 
-    - ready for FT2026-1
+    - ready for FT2026-1 (and listed already in codes.wmo.int/wmdr as experimental)
       - https://github.com/wmo-im/wmds/issues/642 add GOOS program  
 
 - AOB: next meeting
