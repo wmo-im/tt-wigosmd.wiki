@@ -21,10 +21,10 @@
       - https://github.com/wmo-im/wmds/issues/640 potential vorticity unit
 
     - in discussion
-      - https://github.com/wmo-im/wmds/issues/650 retire WV profile (256), provide guidance
       - https://github.com/wmo-im/wmds/issues/645 add water vapour amount fraction
       - https://github.com/wmo-im/wmds/issues/648 correct mass mixing ratio and add definition
       - https://github.com/wmo-im/wmds/issues/653 air temperature definition (follow up from https://github.com/wmo-im/wmds/issues/583 (air temperature))
+      - https://github.com/wmo-im/wmds/issues/650 retire WV profile (256), provide guidance
 
     - waiting for external feedback
       - https://github.com/wmo-im/wmds/issues/559 (data policy)
