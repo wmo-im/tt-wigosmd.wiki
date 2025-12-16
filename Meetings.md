@@ -1,5 +1,5 @@
 # 2025
-* [2025.12.17](https://github.com/wmo-im/tt-wigosmd/wiki/Meeting.2025.11.17)
+* [2025.12.17](https://github.com/wmo-im/tt-wigosmd/wiki/Meeting.2025.12.17)
 * [2025.11.20](https://github.com/wmo-im/tt-wigosmd/wiki/Meeting.2025.11.20)
 * [2025.10.16](https://github.com/wmo-im/tt-wigosmd/wiki/Meeting.2025.10.16)
 * [2025.09.18](https://github.com/wmo-im/tt-wigosmd/wiki/Meeting.2025.09.18)
