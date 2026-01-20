@@ -13,21 +13,23 @@
   - OceanOps (Magali)
 - Review the status of issues on the [project board](https://github.com/orgs/wmo-im/projects/55)
   - New
-    - [5-02-1 Methods of Observation](https://github.com/wmo-im/wmds/issues/666) (Jitze)
-  - Finalize FT2026-1 proposals (if possible) 
-    -  [correct mass mixing ratio and add definition](https://github.com/wmo-im/wmds/issues/648) with PR https://github.com/wmo-im/wmds/pull/664
-    -  [Add Water vapour amount fraction, then verify use of water vapour mixing ratio in OSCAR/Requirements](https://github.com/wmo-im/wmds/issues/645)
-    - [Add air temperature definition](https://github.com/wmo-im/wmds/issues/653)- follow up from https://github.com/wmo-im/wmds/issues/583 (air temperature)
+    - #666 [5-02-1 Methods of Observation](https://github.com/wmo-im/wmds/issues/666) (Jitze)
 
   - Review PRs of approved proposals
-    - https://github.com/wmo-im/wmds/pull/663 add integrated WV definition (Joerg)
-    - https://github.com/wmo-im/wmds/pull/665 add WV pressure definition (Joerg)
-    - https://github.com/wmo-im/wmds/pull/661 retire water vapour (12165) (Joerg)
+    - #646 https://github.com/wmo-im/wmds/pull/663 add integrated WV definition (Joerg)
+    - #647 https://github.com/wmo-im/wmds/pull/665 add WV pressure definition (Joerg)
+    - #649 https://github.com/wmo-im/wmds/pull/661 retire water vapour (12165) (Joerg)
+    - #640 [Addition of Potential Vorticity Unit](https://github.com/wmo-im/wmds/issues/640)
+
+  - Finalize FT2026-1 proposals (if possible) 
+    - #648 [correct mass mixing ratio and add definition](https://github.com/wmo-im/wmds/issues/648) with PR https://github.com/wmo-im/wmds/pull/664
+    - #645 [Add Water vapour amount fraction, then verify use of water vapour mixing ratio in OSCAR/Requirements](https://github.com/wmo-im/wmds/issues/645)
+    - #583 [Add air temperature definition](https://github.com/wmo-im/wmds/issues/653)- follow up from https://github.com/wmo-im/wmds/issues/583 (air temperature)
+    - #641 [Addition of dBZ unit](https://github.com/wmo-im/wmds/issues/641)
+
 
 ***
-    - https://github.com/wmo-im/wmds/issues/640 potential vorticity unit
   - Discuss issues as needed      
-    - https://github.com/wmo-im/wmds/issues/641 add dbZ unit
     - https://github.com/wmo-im/wmds/issues/650 retire WV profile (256), provide guidance
 
   - waiting for external feedback
