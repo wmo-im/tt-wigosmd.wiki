@@ -27,6 +27,7 @@
   - Finalize FT2026-1 proposals (if possible) 
     - #648 [correct mass mixing ratio and add definition](https://github.com/wmo-im/wmds/issues/648) with PR https://github.com/wmo-im/wmds/pull/664
     - #645 [Add Water vapour amount fraction, then verify use of water vapour mixing ratio in OSCAR/Requirements](https://github.com/wmo-im/wmds/issues/645)
+    - #650 [retire WV profile (256), provide guidance](https://github.com/wmo-im/wmds/issues/650)
     - #653 [Add air temperature definition](https://github.com/wmo-im/wmds/issues/653)- follow up from https://github.com/wmo-im/wmds/issues/583 (air temperature)
     - #641 [Addition of dBZ unit](https://github.com/wmo-im/wmds/issues/641)
     - #549 [Add accumulated/amount precipitation definition](https://github.com/wmo-im/wmds/issues/549)
