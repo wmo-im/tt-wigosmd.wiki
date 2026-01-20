@@ -14,11 +14,14 @@
 - Review the status of issues on the [project board](https://github.com/orgs/wmo-im/projects/55)
   - New
     - [5-02-1 Methods of Observation](https://github.com/wmo-im/wmds/issues/666) (Jitze)
-    - Finalize FT2026-1 proposals  
-  - Review PRs
-    - https://github.com/wmo-im/wmds/pull/664 correct mass mixing ratio and add definition
+  - Finalize FT2026-1 proposals  
+    -  [correct mass mixing ratio and add definition](https://github.com/wmo-im/wmds/issues/648) with PR https://github.com/wmo-im/wmds/pull/664
+
+  - Review PRs of approved proposals
+    - https://github.com/wmo-im/wmds/pull/663 add integrated WV definition (Joerg)
+
+***
     - https://github.com/wmo-im/wmds/pull/665 add WV pressure definition
-    - https://github.com/wmo-im/wmds/pull/663 add integrated WV definition
     - https://github.com/wmo-im/wmds/pull/662 add water vapour amount fraction
     - https://github.com/wmo-im/wmds/pull/661 retire water vapour (12165)
     - https://github.com/wmo-im/wmds/issues/640 potential vorticity unit
