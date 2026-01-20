@@ -16,8 +16,8 @@
     - [5-02-1 Methods of Observation](https://github.com/wmo-im/wmds/issues/666) (Jitze)
   - Finalize FT2026-1 proposals (if possible) 
     -  [correct mass mixing ratio and add definition](https://github.com/wmo-im/wmds/issues/648) with PR https://github.com/wmo-im/wmds/pull/664
-    -  [Add Water vapour amount fraction, then verify use of water vapour mixing ratio in OSCAR/Requirement](shttps://github.com/wmo-im/wmds/issues/645 1-01-01)
-    -  [Add air temperature definition](https://github.com/wmo-im/wmds/issues/653) (follow up from https://github.com/wmo-im/wmds/issues/583 (air temperature))
+    -  [Add Water vapour amount fraction, then verify use of water vapour mixing ratio in OSCAR/Requirements](https://github.com/wmo-im/wmds/issues/645)
+    - [Add air temperature definition](https://github.com/wmo-im/wmds/issues/653)- follow up from https://github.com/wmo-im/wmds/issues/583 (air temperature)
 
   - Review PRs of approved proposals
     - https://github.com/wmo-im/wmds/pull/663 add integrated WV definition (Joerg)
