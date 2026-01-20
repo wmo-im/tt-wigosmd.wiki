@@ -14,16 +14,15 @@
 - Review the status of issues on the [project board](https://github.com/orgs/wmo-im/projects/55)
   - New
     - [5-02-1 Methods of Observation](https://github.com/wmo-im/wmds/issues/666) (Jitze)
-  - Finalize FT2026-1 proposals  
+  - Finalize FT2026-1 proposals (if possible) 
     -  [correct mass mixing ratio and add definition](https://github.com/wmo-im/wmds/issues/648) with PR https://github.com/wmo-im/wmds/pull/664
-
+    -  [Add Water vapour amount fraction, then verify use of water vapour mixing ratio in OSCAR/Requirement](shttps://github.com/wmo-im/wmds/issues/645 1-01-01)
   - Review PRs of approved proposals
     - https://github.com/wmo-im/wmds/pull/663 add integrated WV definition (Joerg)
+    - https://github.com/wmo-im/wmds/pull/665 add WV pressure definition (Joerg)
+    - https://github.com/wmo-im/wmds/pull/661 retire water vapour (12165) (Joerg)
 
 ***
-    - https://github.com/wmo-im/wmds/pull/665 add WV pressure definition
-    - https://github.com/wmo-im/wmds/pull/662 add water vapour amount fraction
-    - https://github.com/wmo-im/wmds/pull/661 retire water vapour (12165)
     - https://github.com/wmo-im/wmds/issues/640 potential vorticity unit
   - Discuss issues as needed      
     - https://github.com/wmo-im/wmds/issues/641 add dbZ unit
