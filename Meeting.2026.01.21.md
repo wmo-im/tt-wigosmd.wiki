@@ -15,7 +15,7 @@
   - New
     - [5-02-1 Methods of Observation](https://github.com/wmo-im/wmds/issues/666) (Jitze)
     - Finalize FT2026-1 proposals  
-Review PRs
+  - Review PRs
     - https://github.com/wmo-im/wmds/pull/664 correct mass mixing ratio and add definition
     - https://github.com/wmo-im/wmds/pull/665 add WV pressure definition
     - https://github.com/wmo-im/wmds/pull/663 add integrated WV definition
