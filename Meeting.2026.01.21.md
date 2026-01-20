@@ -24,9 +24,9 @@
   - Finalize FT2026-1 proposals (if possible) 
     - #648 [correct mass mixing ratio and add definition](https://github.com/wmo-im/wmds/issues/648) with PR https://github.com/wmo-im/wmds/pull/664
     - #645 [Add Water vapour amount fraction, then verify use of water vapour mixing ratio in OSCAR/Requirements](https://github.com/wmo-im/wmds/issues/645)
-    - #583 [Add air temperature definition](https://github.com/wmo-im/wmds/issues/653)- follow up from https://github.com/wmo-im/wmds/issues/583 (air temperature)
+    - #653 [Add air temperature definition](https://github.com/wmo-im/wmds/issues/653)- follow up from https://github.com/wmo-im/wmds/issues/583 (air temperature)
     - #641 [Addition of dBZ unit](https://github.com/wmo-im/wmds/issues/641)
-
+    - #549 [Add accumulated/amount precipitation definition](https://github.com/wmo-im/wmds/issues/549)
 
 ***
   - Discuss issues as needed      
@@ -34,8 +34,7 @@
 
   - waiting for external feedback
     - https://github.com/wmo-im/wmds/issues/559 (data policy)
-    - https://github.com/wmo-im/wmds/issues/549 accumulated precipitation
-    - https://github.com/wmo-im/wmds/issues/553 cloud drop effective radius
+    - https://github.com/wmo-im/wmds/issues/549 Add accumulated precipitation
     - https://github.com/wmo-im/wmds/issues/551 liquid water path
     - https://github.com/wmo-im/wmds/issues/552 cloud ice water path
 
