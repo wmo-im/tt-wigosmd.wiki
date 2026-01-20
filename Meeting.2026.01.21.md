@@ -12,6 +12,8 @@
   - ET-EOSDE (Regina)
   - OceanOps (Magali)
 - Review the status of issues on the [project board](https://github.com/orgs/wmo-im/projects/55)
+  - New
+    - [5-02-1 Methods of Observation](https://github.com/wmo-im/wmds/issues/666) (Jitze)
   - Review PRs as needed
     - https://github.com/wmo-im/wmds/pull/664 correct mass mixing ratio and add definition
     - https://github.com/wmo-im/wmds/pull/665 add WV pressure definition
