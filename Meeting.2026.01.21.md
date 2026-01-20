@@ -14,16 +14,13 @@
 - Review the status of issues on the [project board](https://github.com/orgs/wmo-im/projects/55)
   - New
     - #666 [5-02-1 Methods of Observation](https://github.com/wmo-im/wmds/issues/666) (Jitze)
-
   - ready for FT2026-1 
     - [add GOOS program](https://github.com/wmo-im/wmds/issues/642) (and listed already in codes.wmo.int/wmdr as experimental)
-
-  - Review PRs of approved proposals
+  - ready for FT2026-1 - review PRs of approved proposals
     - #646 https://github.com/wmo-im/wmds/pull/663 add integrated WV definition (Joerg)
     - #647 https://github.com/wmo-im/wmds/pull/665 add WV pressure definition (Joerg)
     - #649 https://github.com/wmo-im/wmds/pull/661 retire water vapour (12165) (Joerg)
     - #640 [Addition of Potential Vorticity Unit](https://github.com/wmo-im/wmds/issues/640)
-
   - Finalize FT2026-1 proposals (if possible) 
     - #648 [correct mass mixing ratio and add definition](https://github.com/wmo-im/wmds/issues/648) with PR https://github.com/wmo-im/wmds/pull/664
     - #645 [Add Water vapour amount fraction, then verify use of water vapour mixing ratio in OSCAR/Requirements](https://github.com/wmo-im/wmds/issues/645)
@@ -31,18 +28,12 @@
     - #653 [Add air temperature definition](https://github.com/wmo-im/wmds/issues/653)- follow up from https://github.com/wmo-im/wmds/issues/583 (air temperature)
     - #641 [Addition of dBZ unit](https://github.com/wmo-im/wmds/issues/641)
     - #549 [Add accumulated/amount precipitation definition](https://github.com/wmo-im/wmds/issues/549)
-
-***
-  - Discuss issues as needed      
-    - https://github.com/wmo-im/wmds/issues/650 retire WV profile (256), provide guidance
-
+  - In progress - discuss issues if there is time
+    - #565  [Table 1-01-03 New variable - Sea level](https://github.com/wmo-im/wmds/issues/565)
+    - #559 [Table 9-02 Data policy: deprecate legacy codes](https://github.com/wmo-im/wmds/issues/559)
   - waiting for external feedback
-    - https://github.com/wmo-im/wmds/issues/559 (data policy)
-    - https://github.com/wmo-im/wmds/issues/549 Add accumulated precipitation
-    - https://github.com/wmo-im/wmds/issues/551 liquid water path
-    - https://github.com/wmo-im/wmds/issues/552 cloud ice water path
-
-
+    - #551 [Add cloud liquid water path](https://github.com/wmo-im/wmds/issues/551)
+    - #552 [Add cloud ice water path](https://github.com/wmo-im/wmds/issues/552)
 - AOB: next meeting
 
 ## Notes
