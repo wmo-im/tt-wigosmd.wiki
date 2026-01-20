@@ -15,6 +15,9 @@
   - New
     - #666 [5-02-1 Methods of Observation](https://github.com/wmo-im/wmds/issues/666) (Jitze)
 
+  - ready for FT2026-1 
+    - [add GOOS program](https://github.com/wmo-im/wmds/issues/642) (and listed already in codes.wmo.int/wmdr as experimental)
+
   - Review PRs of approved proposals
     - #646 https://github.com/wmo-im/wmds/pull/663 add integrated WV definition (Joerg)
     - #647 https://github.com/wmo-im/wmds/pull/665 add WV pressure definition (Joerg)
@@ -38,8 +41,6 @@
     - https://github.com/wmo-im/wmds/issues/551 liquid water path
     - https://github.com/wmo-im/wmds/issues/552 cloud ice water path
 
-  - ready for FT2026-1 (and listed already in codes.wmo.int/wmdr as experimental)
-    - https://github.com/wmo-im/wmds/issues/642 add GOOS program  
 
 - AOB: next meeting
 
