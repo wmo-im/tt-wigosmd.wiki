@@ -45,8 +45,15 @@ https://github.com/wmo-im/tt-wigosmd/wiki/Meeting.2026.01.21
 * No updates from other teams
 * Anna reminded mentioned that proposals approved by the end of this meeting will be included in FT2026-1 and issues under discussion will be deferred
 * The team reviewed the following issues (see comments in issues)
-  * 
-
+    - #648 [correct mass mixing ratio and add definition](https://github.com/wmo-im/wmds/issues/648)
+    - #645 [Add Water vapour amount fraction, then verify use of water vapour mixing ratio in OSCAR/Requirements](https://github.com/wmo-im/wmds/issues/645)
+    - #650 [retire WV profile (256), provide guidance](https://github.com/wmo-im/wmds/issues/650)
+    - #653 [Add air temperature definition](https://github.com/wmo-im/wmds/issues/653)- follow up from https://github.com/wmo-im/wmds/issues/583 (air temperature)
+    - #641 [Addition of dBZ unit](https://github.com/wmo-im/wmds/issues/641)
+    - #549 [Add accumulated/amount precipitation definition](https://github.com/wmo-im/wmds/issues/549)
+    - #565  [Table 1-01-03 New variable - Sea level](https://github.com/wmo-im/wmds/issues/565)
+    - #559 [Table 9-02 Data policy: deprecate legacy codes](https://github.com/wmo-im/wmds/issues/559)
+ 
 ## Next meeting
 * February 19, 2026 
 
