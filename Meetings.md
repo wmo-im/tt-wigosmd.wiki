@@ -1,3 +1,6 @@
+# 2026
+* [2026.01.21](https://github.com/wmo-im/tt-wigosmd/wiki/Meeting.2026.01.21)
+
 # 2025
 * [2025.12.17](https://github.com/wmo-im/tt-wigosmd/wiki/Meeting.2025.12.17)
 * [2025.11.20](https://github.com/wmo-im/tt-wigosmd/wiki/Meeting.2025.11.20)
