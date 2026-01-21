@@ -3,7 +3,7 @@
 - Wednesday 21 January 2026 12h - 13h30 UTC
 - online
 
-## Agenda (draft)
+## Agenda
 
 - Open (Joerg) (10')
 - Secretariat updates (Anna) (5')
