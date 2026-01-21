@@ -80,7 +80,7 @@ https://github.com/wmo-im/tt-wigosmd/wiki/Meeting.2026.01.21
 |Luis NUNES|WMO Secretariat / ET-WTR|||
 |Washington OTIENO|WMO Secretariat / Hydrology|||
 |Thinesh SORNALINGAM|Canada / ET-WTR|||
-|Franziska Stürzl|MeteoSwiss / Oscar Surface|[@fstuerzl](https://github.com/orgs/fstuerzl)||
+|Franziska Stürzl|MeteoSwiss / Oscar Surface|[@fstuerzl](https://github.com/orgs/fstuerzl)|X|
 |Jitze VAN DER MEULEN|KNMI / MINT editorial board|[@meulenvd](https://github.com/orgs/meulenvd)||
 |Jeff KEY|GCW| [@jeffrkey](https://github.com/orgs/jeffrkey)||
 |Ran ZHANG|WMO Secretariat / Cryosphere|---|X|
