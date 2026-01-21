@@ -40,8 +40,12 @@
 
 https://github.com/wmo-im/tt-wigosmd/wiki/Meeting.2026.01.21
 
-* 
-
+* Joerg opened the meeting with a welcome to all
+* Round table introductions
+* No updates from other teams
+* Anna reminded mentioned that proposals approved by the end of this meeting will be included in FT2026-1 and issues under discussion will be deferred
+* The team reviewed the following issues (see comments in issues)
+  * 
 
 ## Next meeting
 * February 19, 2026 
