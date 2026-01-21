@@ -38,6 +38,10 @@
 
 ## Notes
 
+https://github.com/wmo-im/tt-wigosmd/wiki/Meeting.2026.01.21
+
+
+
 ## Next meeting
 * February 19, 2026 
 
@@ -49,14 +53,14 @@
 |---|---|---|---|
 |Jörg KLAUSEN (Chair)|Switzerland|[@joergklausen](https://github.com/joergklausen)|X| 
 |Lance BRAASCH|USA|[@lancebraasch](https://github.com/lancebraasch)||
-|Gao CHEN|USA|[@gaochen-larc](https://github.com/gaochen-larc)||
-|Shuli HAN|China|[@hansl2022](https://github.com/hansl2022)||
-|Anne KAMAU|Kenya|[@kamauanne-cpu](https://github.com/kamauanne-cpu)||
+|Gao CHEN|USA|[@gaochen-larc](https://github.com/gaochen-larc)|X|
+|Shuli HAN|China|[@hansl2022](https://github.com/hansl2022)|X|
+|Anne KAMAU|Kenya|[@kamauanne-cpu](https://github.com/kamauanne-cpu)|X|
 |Paolo LEONI|Italy|[@PaoloLeoniIT](https://github.com/PaoloLeoniIT)||
 |Sivashni NAICKER|South Africa|[@TBA](https://github.com/TBA)||
 |---|---|---|---|
-|Magali KRIEGER|OceanOPS/WMO|[@MKrieger29](https://github.com/orgs/MKrieger29)||
-|Anna MILAN|WMO Secretariat|[@amilan17](https://github.com/orgs/amilan17)||
+|Magali KRIEGER|OceanOPS/WMO|[@MKrieger29](https://github.com/orgs/MKrieger29)|X|
+|Anna MILAN|WMO Secretariat|[@amilan17](https://github.com/orgs/amilan17)|X|
 |Martin KRAMP|OceanOPS/WMO|||
 
 ### Guests/contributors
@@ -74,7 +78,7 @@
 |Franziska Stürzl|MeteoSwiss / Oscar Surface|[@fstuerzl](https://github.com/orgs/fstuerzl)||
 |Jitze VAN DER MEULEN|KNMI / MINT editorial board|[@meulenvd](https://github.com/orgs/meulenvd)||
 |Jeff KEY|GCW| [@jeffrkey](https://github.com/orgs/jeffrkey)||
-|Ran ZHANG|WMO Secretariat / Cryosphere|---||
+|Ran ZHANG|WMO Secretariat / Cryosphere|---|X|
 |Kruno PREMEC|WMO Secretariat / ET-EOSDE|---||
 |Belen Martin MIGUEZ|WMO / GCOS|||
 |Champika GALLAGE|WMO / Ocean|@champikagallage||
