@@ -18,6 +18,9 @@
    - Finalize FT2026-1 proposals 
       - #650 [retire WV profile (256), provide guidance](https://github.com/wmo-im/wmds/issues/650)
       - #550 [ Parent issue: water vapour related proposals (1-01-01)](https://github.com/wmo-im/wmds/issues/550)
+   - In progress
+      - #565  [Table 1-01-03 New variable - Sea level](https://github.com/wmo-im/wmds/issues/565)
+      - #666 [5-02-1 Methods of Observation | update of table](https://github.com/wmo-im/wmds/issues/666)
    - ready for FT2026-1 
       - #640 [Addition of Potential Vorticity Unit](https://github.com/wmo-im/wmds/issues/640)
       - #549 [Add accumulated/amount precipitation definition](https://github.com/wmo-im/wmds/issues/549)
@@ -28,9 +31,10 @@
       - #647 https://github.com/wmo-im/wmds/pull/665 add WV pressure definition 
       - #648 [correct mass mixing ratio and add definition](https://github.com/wmo-im/wmds/issues/648)
       - #649 https://github.com/wmo-im/wmds/pull/661 retire water vapour (12165)
-   - In progress
       - #653 [Add air temperature definition](https://github.com/wmo-im/wmds/issues/653)- follow up from https://github.com/wmo-im/wmds/issues/583 (air temperature)
-      - #565  [Table 1-01-03 New variable - Sea level](https://github.com/wmo-im/wmds/issues/565)
+
+
+
 - AOB: next meeting
 
 ## Notes
