@@ -103,7 +103,7 @@ Anna noted that revising a publication and developing a new standard are very di
 
 ### 2. Issues Review
 
-#### 2.1 Issue #650 — Retire WV Profile (256), Provide Guidance
+#### 2.1 Issue #[650](https://github.com/wmo-im/wmds/issues/650) — Retire WV Profile (256), Provide Guidance
 
 Anna summarised the situation. Water vapour profile (code 256) was previously superseded by "water vapour." In the current fast-track cycle (FT2026-1), "water vapour" is being retired. However, the WMO codes registry does not permit a direct transition from "superseded" to "retired," meaning water vapour profile cannot be re-actioned.
 
@@ -113,13 +113,13 @@ Gao Chen noted that "relative humidity with respect to ice" may be missing from 
 
 > **Decision:** Close issue #650. No registry change required. Gao Chen to open a new issue for "relative humidity with respect to ice."
 
-#### 2.2 Issue #550 — Parent Issue: Water Vapour Related Proposals
+#### 2.2 Issue #[550](https://github.com/wmo-im/wmds/issues/550) — Parent Issue: Water Vapour Related Proposals
 
 Anna confirmed that all sub-issues under this parent have been addressed and agreed. The group was reminded not to reopen discussions on codes already finalised in the fast-track. The only outstanding item was the water vapour profile situation, addressed under #650 above.
 
 > **Decision:** All sub-issues resolved. Close parent issue #550.
 
-#### 2.3 Issue #666 — Methods of Observation: Update of Table (5-02-1)
+#### 2.3 Issue #[666](https://github.com/wmo-im/wmds/issues/666) — Methods of Observation: Update of Table (5-02-1)
 
 Jitze provided an update. A proposal will be submitted to the next SC-MINT meeting and INFCOM for updating the methods of observation table. Key concerns raised:
 
