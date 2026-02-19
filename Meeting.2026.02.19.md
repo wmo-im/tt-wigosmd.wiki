@@ -16,23 +16,21 @@
    - New
       - #667 [1-01-04 Observed variable - measurand (outer space) -- Ionosonde ontology from GION](https://github.com/wmo-im/wmds/issues/667)
    - Finalize FT2026-1 proposals 
-    - #549 [Add accumulated/amount precipitation definition](https://github.com/wmo-im/wmds/issues/549)
-   - #641 [Addition of dBZ unit](https://github.com/wmo-im/wmds/issues/641)
-    - #646 1-01-01 Add definition for Integrated water vapour https://github.com/wmo-im/wmds/pull/663 add integrated WV definition
-   - #650 [retire WV profile (256), provide guidance](https://github.com/wmo-im/wmds/issues/650)
-    - #653 [Add air temperature definition](https://github.com/wmo-im/wmds/issues/653)- follow up from https://github.com/wmo-im/wmds/issues/583 (air temperature)
-    -#550 [ Parent issue: water vapour related proposals (1-01-01)](https://github.com/wmo-im/wmds/issues/550)
- - ready for FT2026-1 
-    - #640 [Addition of Potential Vorticity Unit](https://github.com/wmo-im/wmds/issues/640)
-    - [add GOOS program](https://github.com/wmo-im/wmds/issues/642) (and listed already in codes.wmo.int/wmdr as experimental)
-    - #645 [Add Water vapour amount fraction, then verify use of water vapour mixing ratio in OSCAR/Requirements](https://github.com/wmo-im/wmds/issues/645)
-    - #647 https://github.com/wmo-im/wmds/pull/665 add WV pressure definition 
-    - #648 [correct mass mixing ratio and add definition](https://github.com/wmo-im/wmds/issues/648)
-    - #649 https://github.com/wmo-im/wmds/pull/661 retire water vapour (12165)
-- In progress
-    - #565  [Table 1-01-03 New variable - Sea level](https://github.com/wmo-im/wmds/issues/565)
-
-
+      - #650 [retire WV profile (256), provide guidance](https://github.com/wmo-im/wmds/issues/650)
+      - #550 [ Parent issue: water vapour related proposals (1-01-01)](https://github.com/wmo-im/wmds/issues/550)
+   - ready for FT2026-1 
+      - #640 [Addition of Potential Vorticity Unit](https://github.com/wmo-im/wmds/issues/640)
+      - #549 [Add accumulated/amount precipitation definition](https://github.com/wmo-im/wmds/issues/549)
+      - #641 [Addition of dBZ unit](https://github.com/wmo-im/wmds/issues/641)
+      - #642 [add GOOS program](https://github.com/wmo-im/wmds/issues/642) (and listed already in codes.wmo.int/wmdr as experimental)
+      - #645 [Add Water vapour amount fraction, then verify use of water vapour mixing ratio in OSCAR/Requirements](https://github.com/wmo-im/wmds/issues/645)
+      - #646 1-01-01 Add definition for Integrated water vapour https://github.com/wmo-im/wmds/pull/663 add integrated WV definition
+      - #647 https://github.com/wmo-im/wmds/pull/665 add WV pressure definition 
+      - #648 [correct mass mixing ratio and add definition](https://github.com/wmo-im/wmds/issues/648)
+      - #649 https://github.com/wmo-im/wmds/pull/661 retire water vapour (12165)
+   - In progress
+      - #653 [Add air temperature definition](https://github.com/wmo-im/wmds/issues/653)- follow up from https://github.com/wmo-im/wmds/issues/583 (air temperature)
+      - #565  [Table 1-01-03 New variable - Sea level](https://github.com/wmo-im/wmds/issues/565)
 - AOB: next meeting
 
 ## Notes
