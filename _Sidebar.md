@@ -1,5 +1,5 @@
 *   [Home](Home)
 *   [Meetings](https://github.com/wmo-im/tt-wigosmd/wiki/Meetings)
-    * [2026](https://github.com/wmo-im/tt-wigosmd/wiki/Meetings/2026)
+    * [2026](https://github.com/wmo-im/tt-wigosmd/wiki/2026)
 *   [WIGOS Codes issues](https://github.com/wmo-im/wmds/issues)
 *   [Procedures for Amendments](https://github.com/wmo-im/tt-wigosmd/wiki/Procedures-for-Amendments)
