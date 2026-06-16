@@ -1,1 +1,11 @@
-T
+* [2025.12.17](https://github.com/wmo-im/tt-wigosmd/wiki/Meeting.2025.12.17)
+* [2025.11.20](https://github.com/wmo-im/tt-wigosmd/wiki/Meeting.2025.11.20)
+* [2025.10.16](https://github.com/wmo-im/tt-wigosmd/wiki/Meeting.2025.10.16)
+* [2025.09.18](https://github.com/wmo-im/tt-wigosmd/wiki/Meeting.2025.09.18)
+* [2025.07.01](https://github.com/wmo-im/tt-wigosmd/wiki/Meeting.2025.07.01)
+* [2025.06.12](https://github.com/wmo-im/tt-wigosmd/wiki/Meeting.2025.06.12)
+* [2025.05.15](https://github.com/wmo-im/tt-wigosmd/wiki/Meeting.2025.05.15)
+* [2025.04.17](https://github.com/wmo-im/tt-wigosmd/wiki/Meeting.2025.04.17)
+* [2025.03.20](https://github.com/wmo-im/tt-wigosmd/wiki/Meeting.2025.03.20)
+* [2025.02.20](https://github.com/wmo-im/tt-wigosmd/wiki/Meeting.2025.02.20)
+* [2025.01.16](https://github.com/wmo-im/tt-wigosmd/wiki/Meeting.2025.01.16)
