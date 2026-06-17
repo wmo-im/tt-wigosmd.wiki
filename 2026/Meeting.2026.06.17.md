@@ -15,12 +15,19 @@
    - #667 [1-01-04 Observed variable - measurand (outer space) -- Ionosonde ontology from GION](https://github.com/wmo-im/wmds/issues/667)
    - #672 [Cardinality of GeopositioningMethodType](https://github.com/wmo-im/wmds/issues/672)
 - New hydro proposals for potential inclusion FT2026-2
-   - [Water depth](https://github.com/wmo-im/wmds/issues/684)
-   - [Water pH](https://github.com/wmo-im/wmds/issues/679)
-   - [Water temperature](https://github.com/wmo-im/wmds/issues/678)
-- Other hydro amendments proposed
-  - 
- #684
+   - [1-01-05 Water Depth - New](https://github.com/wmo-im/wmds/issues/684)
+   - [1-01-05 Water pH - new](https://github.com/wmo-im/wmds/issues/679)
+   - [1-01-05 Water Temperature - New](https://github.com/wmo-im/wmds/issues/678)
+- Other hydro amendments proposed (if there is time to review)
+  - [1-01-01 Duration of precipitation - request for description](https://github.com/wmo-im/wmds/issues/675)
+  - [1-01-01 intensity of precipitation - add description](https://github.com/wmo-im/wmds/issues/676)
+  - [1-01-05 Water equivalent of snow cover -  update definition](https://github.com/wmo-im/wmds/issues/677)
+  - [1-01-01 actual evaporation - amendment](https://github.com/wmo-im/wmds/issues/680)
+  - [1-01-05 Soil moisture - update definition](https://github.com/wmo-im/wmds/issues/681)
+  - [1-01-05 Water Level - update definition](https://github.com/wmo-im/wmds/issues/682)
+  - [1-01-05 Stream level - update definition](https://github.com/wmo-im/wmds/issues/683)
+  - [1-01-05 Stream Discharge - update definition](https://github.com/wmo-im/wmds/issues/685)
+
 - WMDR2 (Joerg)
   - WMDR2 plan
   - UML model overview
