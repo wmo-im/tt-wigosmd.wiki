@@ -37,8 +37,6 @@
    - 16 July - cancelled
    - 20 August - tenatively keep
 
-https://github.com/wmo-im/tt-wigosmd/wiki/Meeting.2026.06.17 notes:
-
 ## Notes
 
 - Joerg opened the meeting with a welcome to all. 
