@@ -51,7 +51,7 @@
 - The team discussed the following FT2026-2 proposals (see notes in issue comments)
    - #667 [1-01-04 Observed variable - measurand (outer space) -- Ionosonde ontology from GION](https://github.com/wmo-im/wmds/issues/667)
    - #672 [Cardinality of GeopositioningMethodType](https://github.com/wmo-im/wmds/issues/672)
-- Washington briefly introduced the Hydro proposals 
+- Washington briefly introduced the Hydro proposals new codes and they were deferred until a later fast-track
 
 - Joerg talked about the progress of WMDR2 and demonstrated the UML, some bullets below 
   - it will be JSON, OGC API records
