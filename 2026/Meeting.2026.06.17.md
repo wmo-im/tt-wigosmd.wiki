@@ -13,7 +13,14 @@
   - OceanOps (Magali)
 - Review the fast-track 2026-2 issues on the [project board](https://github.com/orgs/wmo-im/projects/55)
    - #667 [1-01-04 Observed variable - measurand (outer space) -- Ionosonde ontology from GION](https://github.com/wmo-im/wmds/issues/667)
-   - #672 [Cardinality of GeopositioningMethodType](https://github.com/wmo-im/wmds/issues/672) 
+   - #672 [Cardinality of GeopositioningMethodType](https://github.com/wmo-im/wmds/issues/672)
+- New hydro proposals for potential inclusion FT2026-2
+   - [Water depth](https://github.com/wmo-im/wmds/issues/684)
+   - [Water pH](https://github.com/wmo-im/wmds/issues/679)
+   - [Water temperature](https://github.com/wmo-im/wmds/issues/678)
+- Other hydro amendments proposed
+  - 
+ #684
 - WMDR2 (Joerg)
   - WMDR2 plan
   - UML model overview
