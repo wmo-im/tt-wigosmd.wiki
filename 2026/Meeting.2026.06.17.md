@@ -35,7 +35,7 @@
 
 - AOB: next meeting
    - 16 July - cancelled
-   - 20 August - tenatively keep
+   - 20 August - tentatively keep
 
 ## Notes
 
