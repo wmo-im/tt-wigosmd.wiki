@@ -20,7 +20,7 @@
   - UML model overview
 
 - AOB: next meeting
-   - 17 September - to be confirmed
+   - 15 September - to be confirmed
 
 ## Notes
 
