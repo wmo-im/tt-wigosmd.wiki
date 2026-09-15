@@ -3,7 +3,7 @@
 - Thursday 15 September 2026 12h - 13h30 UTC
 - online
 
-## Agenda (draft)
+## Agenda
 
 - Open (Joerg) (10')
 - Secretariat updates (Anna) (5')
@@ -18,7 +18,7 @@
    - 21 October - to be confirmed
 
 ## Notes
-
+To be added
 
 ## Invitees and attendance
 
@@ -26,16 +26,16 @@
 
 |Name | Country/Affiliation | GitHub handle | Attendance |
 |---|---|---|---|
-|Jörg KLAUSEN (Chair)|Switzerland|[@joergklausen](https://github.com/joergklausen)|| 
+|Jörg KLAUSEN (Chair)|Switzerland|[@joergklausen](https://github.com/joergklausen)|X| 
 |Lance BRAASCH|USA|[@lancebraasch](https://github.com/lancebraasch)||
-|Gao CHEN|USA|[@gaochen-larc](https://github.com/gaochen-larc)||
-|Shuli HAN|China|[@hansl2022](https://github.com/hansl2022)||
+|Gao CHEN|USA|[@gaochen-larc](https://github.com/gaochen-larc)|X|
+|Shuli HAN|China|[@hansl2022](https://github.com/hansl2022)|X|
 |Anne KAMAU|Kenya|[@kamauanne-cpu](https://github.com/kamauanne-cpu)||
 |Paolo LEONI|Italy|[@PaoloLeoniIT](https://github.com/PaoloLeoniIT)||
 |Sivashni NAICKER|South Africa|[@TBA](https://github.com/TBA)||
 |---|---|---|---|
-|Magali KRIEGER|OceanOPS/WMO|[@MKrieger29](https://github.com/orgs/MKrieger29)||
-|Anna MILAN|WMO Secretariat|[@amilan17](https://github.com/orgs/amilan17)||
+|Magali KRIEGER|OceanOPS/WMO|[@MKrieger29](https://github.com/orgs/MKrieger29)|X|
+|Anna MILAN|WMO Secretariat|[@amilan17](https://github.com/orgs/amilan17)|X|
 |Martin KRAMP|OceanOPS/WMO|||
 
 ### Guests/contributors
