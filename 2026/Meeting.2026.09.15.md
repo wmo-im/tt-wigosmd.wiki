@@ -15,10 +15,20 @@
 - Proposals for hydrological codes
 - Plan for a consolidated observed properties code list (from multiple observed variable code lists)
 - AOB: next meeting
-   - 21 October - to be confirmed
+   - 21 October
 
-## Notes
-To be added
+## Notes (DRAFT)
+- Joerg opened the meeting with an update on the status of WMDR2 and expressed concerns about ownership of the standard, the role of TT-WIGOSMD and how the current model doesn't cover many use cases. 
+- Anna explained that there is an INFCOM/EC proposal to shorten the duration of NFP review for fast-track approval
+- Plan for a consolidated observed properties code list (from multiple observed variable code lists)- anna will create placeholders for wmdr2 codes in ci.codes.wmo.int and the development will be at https://github.com/wmo-im/wmdr2-codes
+- next meeting confirmed for 21 October
+- the team reviewed the following new proposals: 
+  - https://github.com/wmo-im/wmds/issues/679
+  - https://github.com/wmo-im/wmds/issues/676
+  - https://github.com/wmo-im/wmds/issues/677
+  - 
+
+
 
 ## Invitees and attendance
 
@@ -30,7 +40,6 @@ To be added
 |Lance BRAASCH|USA|[@lancebraasch](https://github.com/lancebraasch)||
 |Gao CHEN|USA|[@gaochen-larc](https://github.com/gaochen-larc)|X|
 |Shuli HAN|China|[@hansl2022](https://github.com/hansl2022)|X|
-|Anne KAMAU|Kenya|[@kamauanne-cpu](https://github.com/kamauanne-cpu)||
 |Paolo LEONI|Italy|[@PaoloLeoniIT](https://github.com/PaoloLeoniIT)||
 |Sivashni NAICKER|South Africa|[@TBA](https://github.com/TBA)||
 |---|---|---|---|
