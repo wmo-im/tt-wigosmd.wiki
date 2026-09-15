@@ -17,18 +17,18 @@
 - AOB: next meeting
    - 21 October
 
-## Notes (DRAFT)
-- Joerg opened the meeting with an update on the status of WMDR2 and expressed concerns about ownership of the standard, the role of TT-WIGOSMD and how the current model doesn't cover many use cases. 
-- Anna explained that there is an INFCOM/EC proposal to shorten the duration of NFP review for fast-track approval
-- Plan for a consolidated observed properties code list (from multiple observed variable code lists)- anna will create placeholders for wmdr2 codes in ci.codes.wmo.int and the development will be at https://github.com/wmo-im/wmdr2-codes
-- next meeting confirmed for 21 October
-- the team reviewed the following new proposals: 
+## Notes
+- Jörg opened by flagging continued concerns about ownership of the WIGOS Metadata Standard (WMDR2): the ad hoc team working on a JSON/MVP transition under the OSCAR Surface renewal has, in his view, produced a schema that is semantically too thin, and he is still trying to align this with Tom Kralidis. Gao walked through a use-case-by-use-case comparison (aided by a Gemini-based gap assessment) of how well the current schema handles real WDC records (e.g. WDCGG greenhouse-gas data, A-Gauge/OceanOps stations), concluding that neither schema fully covers all use cases and that this comparison work should continue and expand. 
+- None of the invited team updates (ET-WTR/TT-WOT, ET-EOSDE, OceanOps, HMEI) were delivered — Regina and the hydrology/HMEI representatives were not present. 
+- Anna gave a Secretariat update on two items in fast-track review (a WIGOS code territory-name alignment and a notation fix) and a proposed amendment shortening the Fast Track national-focal-point review period from two months to one. 
+- Joerg explained the plan for a consolidated observed properties code list (from multiple observed variable code lists). Anna will create placeholders for WMDR2 codes in https://ci.codes.wmo.int (dev site), development is in the https://github.com/wmo-im/wmdr2-codes repository.
+- The team then went through some of the submitted hydrology code proposals, with Jörg cautioning against duplicating observed properties (e.g. water temperature, water pH, water depth) that already exist under other code lists elsewhere, favoring instead using WMDR2's new observed-properties table as the consolidation point.See notes in the comments of the issues below. 
+  - https://github.com/wmo-im/wmds/issues/675
   - https://github.com/wmo-im/wmds/issues/679
   - https://github.com/wmo-im/wmds/issues/676
   - https://github.com/wmo-im/wmds/issues/677
-  - 
 
-
+- The meeting closed with a call for volunteers to pick up open GitHub issues and confirmation of the next meeting date.
 
 ## Invitees and attendance
 
