@@ -7,6 +7,7 @@
 
 - Open (Joerg) (10')
 - Secretariat updates (Anna) (5')
+   - https://github.com/wmo-im/wmds/pull/699
 - Discuss hydro proposals (as time permits while Washington is attending)
   - [1-01-01 Duration of precipitation- request for description](https://github.com/wmo-im/wmds/issues/675)
   - [1-01-01 intensity of precipitation - add description](https://github.com/wmo-im/wmds/issues/676)
