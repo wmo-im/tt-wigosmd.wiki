@@ -38,7 +38,7 @@
 
 ### TECO Amsterdam Update
 
-<Jörg Klausen> reported on participation in the TECO conference in Amsterdam, held alongside the WMO exhibition and private-sector engagement activities.
+Jörg reported on participation in the TECO conference in Amsterdam, held alongside the WMO exhibition and private-sector engagement activities.
 
 Key points:
 
@@ -50,7 +50,7 @@ Key points:
 
 ### First Mile Standard and CF Naming Conventions
 
-A discussion was held regarding the WMO First Mile Standard.
+The group discussed the WMO First Mile Standard.
 
 Key points:
 
@@ -66,7 +66,7 @@ Key points:
 
 ### Repository Cleanup Activities
 
-<Anna Milan> highlighted a pull request opened by Tom to simplify and clean up the repository structure.
+Anna highlighted a pull request opened by Tom to simplify and clean up the repository structure.
 
 Key points:
 
@@ -76,7 +76,7 @@ Key points:
 - Following the merge, the `tables` directory will become the authoritative location for table maintenance.
 - Team members were encouraged to review the pull request before it is merged.
 
-### The team reviewed the folloowing hydrological variable proposals
+### The team reviewed the following hydrological variable proposals
 (see notes in issue comments)
  - [1-01-01 Duration of precipitation- request for description (675)](https://github.com/wmo-im/wmds/issues/675)
  - [1-01-01 intensity of precipitation - add description](https://github.com/wmo-im/wmds/issues/676)
