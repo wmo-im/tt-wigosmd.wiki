@@ -34,7 +34,7 @@
   - HMEI Observing Methods (Jitze/Aki)
 - AOB: next meeting — 19 November (TBC)
 
-## Notes (DRAFT)
+## Notes
 
 ### TECO Amsterdam Update
 
