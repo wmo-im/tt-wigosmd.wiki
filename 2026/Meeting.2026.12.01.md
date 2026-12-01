@@ -3,7 +3,7 @@
 - Tuesday 1 December 2026, 12h00 – 13h30 UTC
 - Online (MS Teams)
 
-## Agenda (DRAFT)
+## Agenda
 
 - Open (Joerg) (10')
 - Secretariat updates (Anna) (5')
@@ -26,7 +26,16 @@
   - HMEI Observing Methods (Jitze/Aki)
 - AOB: next meeting 17 December 
 
-## Notes
+## Notes (DRAFT)
+
+* https://github.com/wmo-im/wmds/issues/708
+* https://github.com/wmo-im/wmds/issues/706
+* https://github.com/wmo-im/wmds/issues/704
+* https://github.com/wmo-im/wmds/issues/701
+* https://github.com/wmo-im/wmds/issues/685
+* [1-01-05 Water Depth - New](https://github.com/wmo-im/wmds/issues/684)
+
+
 
 ## Invitees and attendance
 
