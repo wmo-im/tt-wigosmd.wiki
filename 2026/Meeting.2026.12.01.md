@@ -32,7 +32,16 @@ Anna and Joerg reported back from INFCOM. The main outcome for the team is appro
 
 On proposals, the team agreed to fix the hygroscopic growth factor unit ([#708](https://github.com/wmo-im/wmds/issues/708)) and the CAS number and chemistry corrections ([#706](https://github.com/wmo-im/wmds/issues/706)) in the next fast-track. It also opened a new WDQMS contact-role code list ([#701](https://github.com/wmo-im/wmds/issues/701)) for review. A first pass at the hydrology proposals found citation problems with references to WMO-No. 385. It also showed that "water level" and "water depth" need clearer definitions, since three distinct concepts are in play. Washington will take these questions back to the hydrology experts. Code architecture items were not reached. The next meeting stays on 17 December, moved one hour later to 13:00 UTC.
 
-## Notes
+## Notes (DRAFT)
+
+* https://github.com/wmo-im/wmds/issues/708
+* https://github.com/wmo-im/wmds/issues/706
+* https://github.com/wmo-im/wmds/issues/704
+* https://github.com/wmo-im/wmds/issues/701
+* https://github.com/wmo-im/wmds/issues/685
+* [1-01-05 Water Depth - New](https://github.com/wmo-im/wmds/issues/684)
+
+
 
 ### Open and Secretariat updates
 
