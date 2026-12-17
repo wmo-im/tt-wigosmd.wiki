@@ -7,8 +7,7 @@
 
 - Open (Joerg) (10')
 - Secretariat updates (Anna) (5')
-- Review proposals
-- Updates from other teams as relevant (15' max)
+- [Review proposals](https://github.com/orgs/wmo-im/projects/55)- Updates from other teams as relevant (15' max)
   - ET-WTR/TT-WOT (Thinesh) — not discussed
   - ET-EOSDE (Regina)
   - OceanOps (Magali) — not discussed
