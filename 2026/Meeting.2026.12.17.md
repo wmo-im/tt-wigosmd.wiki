@@ -7,11 +7,12 @@
 
 - Open (Joerg) (10')
 - Secretariat updates (Anna) (5')
-- [Review proposals](https://github.com/orgs/wmo-im/projects/55)- Updates from other teams as relevant (15' max)
-  - ET-WTR/TT-WOT (Thinesh) — not discussed
+- [Review proposals](https://github.com/orgs/wmo-im/projects/55)
+- Updates from other teams as relevant (15' max)
+  - ET-WTR/TT-WOT (Thinesh) 
   - ET-EOSDE (Regina)
-  - OceanOps (Magali) — not discussed
-  - HMEI Observing Methods (Jitze/Aki) — not discussed
+  - OceanOps (Magali) 
+  - HMEI Observing Methods (Jitze/Aki) 
 - AOB: next meeting XX January
 
 ## Summary
