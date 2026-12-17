@@ -13,11 +13,20 @@
   - ET-EOSDE (Regina)
   - OceanOps (Magali) 
   - HMEI Observing Methods (Jitze/Aki) 
-- AOB: next meeting XX January
+- AOB: next meeting 21 January 12 UTC
 
 ## Summary
+to be added
 
 ## Notes (DRAFT)
+- https://github.com/wmo-im/wmds/issues/672
+- https://github.com/wmo-im/wmds/issues/708
+- https://github.com/wmo-im/wmds/issues/675
+- https://github.com/wmo-im/wmds/issues/676
+- https://github.com/wmo-im/wmds/issues/677
+- https://github.com/wmo-im/wmds/issues/706
+- https://github.com/wmo-im/wmds/issues/678
+- https://github.com/wmo-im/wmds/issues/679
 
 
 ## Invitees and attendance
@@ -28,16 +37,16 @@
 |---|---|---|---|
 | Joerg Klausen | Chair | | ✅ |
 | Anna Milan | WMO Secretariat | | ✅ |
-| Gao Chen | NASA LaRC | | ✅ |
+| Gao Chen | NASA LaRC | | ❌  |
 | Shuli Han | | | ✅ |
-| Magali Krieger | OceanOps | |  |
+| Magali Krieger | OceanOps | | ✅ |
 | Paolo | | | ❌ |
 
 ### Guests/contributors
 
 | Name | Role / Affiliation | GitHub | Present |
 |---|---|---|---|
-| Regina Yasmin | ET-EOSDE | | ✅ |
-| Washington Otieno | Hydrology | | ✅ |
+| Regina Yasmin | ET-EOSDE | |  |
+| Washington Otieno | Hydrology | |  |
 | Morgan Silverman | NASA LaRC | | ✅ |
-| Francisca | | | |
+| Francisca | | | ✅|
